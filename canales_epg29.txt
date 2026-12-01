@@ -767,7 +767,7 @@ en:.Rotana.Cinema.Egypt.ae,en: Rotana Cinema Egypt,https://starzplay-img-prod-ss
 en:.K.Music.-.Live.ae,en: K Music - Live,
 en:.CGTN.Discovering.China.ae,en: CGTN Discovering China,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/ctgndiscoveringchina/active/36d95c97435ea7bccc65b6055e870e71.png
 en:.CGTN.China.Travel.ae,en: CGTN China Travel,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/cgtnchinatravel/active/81b6e3f487603b8c42152a464da36103.png
-en:.Concerto.TV.ae,en: Concerto TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/concreto-active.png
+en:.Concerto.TV.ae,en: Concerto TV,
 en:.That's.Rock.ae,en: That's Rock,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/nowrock-active.png
 en:.That’s.80s.ae,en: That’s 80s,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/now80s-active.png
 en:.Pet.Club.TV.ae,en: Pet Club TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/petclub-active.png
@@ -888,7 +888,7 @@ ar:.روتانا.سينما.مصر.ae,ar: روتانا سينما مصر,https:/
 ar:.كيه.ميوزيك.-.مباشر.ae,ar: كيه ميوزيك - مباشر,
 ar:.سي.جي.تي.ان.ديسكفرينغ.تشاينا.ae,ar: سي جي تي ان ديسكفرينغ تشاينا,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/ctgndiscoveringchina/active/36d95c97435ea7bccc65b6055e870e71.png
 ar:.سي.جي.تي.ان.تشاينا.ترافل.ae,ar: سي جي تي ان تشاينا ترافل,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/cgtnchinatravel/active/81b6e3f487603b8c42152a464da36103.png
-ar:.تلفزيون.كونشيرتو.ae,ar: تلفزيون كونشيرتو,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/concreto-active.png
+ar:.تلفزيون.كونشيرتو.ae,ar: تلفزيون كونشيرتو,
 ar:.ذاتس.روك.ae,ar: ذاتس روك,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/nowrock-active.png
 ar:.ذاتس.إيتيز.ae,ar: ذاتس إيتيز,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/now80s-active.png
 ar:.برنامج.نادي.الحيوانات.الأليفة.التلفزيوني.ae,ar: برنامج نادي الحيوانات الأليفة التلفزيوني,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/petclub-active.png
