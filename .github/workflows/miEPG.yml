@@ -30,10 +30,13 @@ jobs:
         git config user.name "GitHub Actions"
         git config user.email "actions@github.com"
         
-    - name: Subir archivos 
+    - name: Subir archivos
       run: |
         git add .
+        if git diff --cached --quiet; then
+          echo "No hay cambios que subir"
+          exit 0
+        fi
         git commit -m "Nuevo miEPG.xml"
-        git push
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        git pull --rebase origin main
+        git push origin HEAD:main
