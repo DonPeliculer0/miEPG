@@ -699,8 +699,8 @@ en:.STARZPLAY.Cricket.ae,en: STARZPLAY Cricket,https://starzplay-img-prod-ssl.ak
 en:.STARZPLAY.Golf.ae,en: STARZPLAY Golf,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/golflife-active.png
 en:.AD.Sports.Extra.ae,en: AD Sports Extra,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/adsportsasia2-active.png
 en:.Red.Bull.TV.Live.ae,en: Red Bull TV Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/Redbull-Colored.png
-en:.DAZN.Ringside.ae,en: DAZN Ringside,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/dazncombat-active.png
-en:.StarzPlay.Rugby.ae,en: StarzPlay Rugby,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplayrugby/active/565476417d766816d04d5a372fa54032.png
+en:.DAZN.Ringside.ae,en: DAZN Ringside,
+en:.StarzPlay.Rugby.ae,en: StarzPlay Rugby,
 en:.FIFA+.Live.ae,en: FIFA+ Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/fifaplus-active.png
 en:.Super.League.Kerala.ae,en: Super League Kerala,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/superleaguekerala/active/751c66af924f752bf5327a258b7dfc07.png
 en:.Baynounah.TV.ae,en: Baynounah TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/baynouahtv/active/8b723ad288abb23eeaf34ef4ab7e4f15.png
@@ -820,8 +820,8 @@ ar:.ستارزبلاي.كريكيت.ae,ar: ستارزبلاي كريكيت,https
 ar:.ستارزبلاي.جولف.ae,ar: ستارزبلاي جولف,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/golflife-active.png
 ar:.أبوظبي.الرياضية.إكسترا.ae,ar: أبوظبي الرياضية إكسترا,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/adsportsasia2-active.png
 ar:.Red.Bull.TV.Live.ae,ar: Red Bull TV Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/Redbull-Colored.png
-ar:.دازن.رينغسايد.ae,ar: دازن رينغسايد,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/dazncombat-active.png
-ar:.ستارزبلاي.رغبي.ae,ar: ستارزبلاي رغبي,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplayrugby/active/565476417d766816d04d5a372fa54032.png
+ar:.دازن.رينغسايد.ae,ar: دازن رينغسايد,
+ar:.ستارزبلاي.رغبي.ae,ar: ستارزبلاي رغبي,
 ar:.فيفا+.ae,ar: فيفا+,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/fifaplus-active.png
 ar:.دوري.كيرالا.الممتاز.ae,ar: دوري كيرالا الممتاز,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/superleaguekerala/active/751c66af924f752bf5327a258b7dfc07.png
 ar:.قناة.بينونة.ae,ar: قناة بينونة,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/baynouahtv/active/8b723ad288abb23eeaf34ef4ab7e4f15.png
