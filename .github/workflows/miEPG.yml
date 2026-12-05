@@ -2,7 +2,7 @@ name: miEPG
 
 on:
   schedule:
-    - cron: '08 14 * * *' # Ejecutar a las 15:08 PM (ten en cuenta el horario verano/invierno)
+    - cron: '37 12 * * *' # Ejecutar a las 13:37 PM (ten en cuenta el horario verano/invierno)
   workflow_dispatch:
 permissions:
    contents: write
