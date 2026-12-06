@@ -662,7 +662,7 @@ ERI.Radio.3.ae,ERI Radio 3,https://www.sat.tv/wp-content/themes/twentytwenty-chi
 ERI.Radio.4.ae,ERI Radio 4,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-188289.png
 en:.Sky.News.Arabia.-.Live.ae,en: Sky News Arabia - Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/skynews/active/d8459747c839a7a4245dba1c26c69ed7.png
 en:.Abu.Dhabi.Sports.1.ae,en: Abu Dhabi Sports 1,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadsports1/active/05ec3a0dd0f04e36e25a7b6e4b8e90d8.png
-en:.Abu.Dhabi.Sports.2.ae,en: Abu Dhabi Sports 2,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadsports2/active/84f5309012f3e824633d9b9b35856dbb.png
+en:.Abu.Dhabi.Sports.2.ae,en: Abu Dhabi Sports 2,
 en:.Abu.Dhabi.Sports.HDR.ae,en: Abu Dhabi Sports HDR,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/abudhabisportshdr/active/208e52ee8e33007aff211b097204378f.png
 en:.STARZPLAY.Sports.1.ae,en: STARZPLAY Sports 1,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplaysports1/active/ef4231c5fe16f3cbc97c7219a04ad7be.png
 en:.STARZPLAY.Sports.2.ae,en: STARZPLAY Sports 2,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplaysports2/active/7f3318d8cd582c3e98cb7be5b3aabe19.png
@@ -670,7 +670,7 @@ en:.Cricbuzz.1.ae,en: Cricbuzz 1,https://starzplay-img-prod-ssl.akamaized.net/pr
 en:.Cricbuzz.2.ae,en: Cricbuzz 2,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/criclife3-active.png
 en:.Al.Emarat.TV.ae,en: Al Emarat TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnalemarattv/active/2b6092733df431e839de5e8b5acc5170.png
 en:.Abu.Dhabi.TV.ae,en: Abu Dhabi TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnabudhabichannel/active/5053dc59a6720698c26127b27e5e2098.png
-en:.National.Geographic.Abu.Dhabi.ae,en: National Geographic Abu Dhabi,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/nationalgeographicabudhabitv/active/28116b613c9c8ccbb1a27a47cc862b6c.png
+en:.National.Geographic.Abu.Dhabi.ae,en: National Geographic Abu Dhabi,
 en:.2M.Monde.ae,en: 2M Monde,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/2mmondetv-active.png
 en:.ejunior.ae,en: ejunior,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/e-junior/active/c9230b8eb40375d23c8217af7307003f.png
 en:.Majid.TV.ae,en: Majid TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnmajidtv/active/5163ffff9fd071945b7d1c2691be5582.png
@@ -703,7 +703,7 @@ en:.DAZN.Ringside.ae,en: DAZN Ringside,
 en:.StarzPlay.Rugby.ae,en: StarzPlay Rugby,
 en:.FIFA+.Live.ae,en: FIFA+ Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/fifaplus-active.png
 en:.Super.League.Kerala.ae,en: Super League Kerala,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/superleaguekerala/active/751c66af924f752bf5327a258b7dfc07.png
-en:.Baynounah.TV.ae,en: Baynounah TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/baynouahtv/active/8b723ad288abb23eeaf34ef4ab7e4f15.png
+en:.Baynounah.TV.ae,en: Baynounah TV,
 en:.Yas.ae,en: Yas,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnyastv/active/bc02dafed731fb108be055d04e267342.png
 en:.AD.Fight.ae,en: AD Fight,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/adfight/active/148e429d490678b682f11eb5046f99ca.png
 en:.Kanal.D.Drama.ae,en: Kanal D Drama,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/kanalddrama/active/d1f21ca8367d4176212f2b5573950418.png
@@ -783,7 +783,7 @@ en:.Radio.1.ae,en: Radio 1,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-
 en:.Abu.Dhabi.FM.ae,en: Abu Dhabi FM,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/abudhabifm/active/4c5b88c3228df5b7bacf91f69993e0bc.png
 ar:.سكاي.نيوز.عربية.-.مباشر.ae,ar: سكاي نيوز عربية - مباشر,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/skynews/active/d8459747c839a7a4245dba1c26c69ed7.png
 ar:.1.أبوظبي.الرياضية.ae,ar: 1 أبوظبي الرياضية,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadsports1/active/05ec3a0dd0f04e36e25a7b6e4b8e90d8.png
-ar:.2.أبوظبي.الرياضية.ae,ar: 2 أبوظبي الرياضية,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadsports2/active/84f5309012f3e824633d9b9b35856dbb.png
+ar:.2.أبوظبي.الرياضية.ae,ar: 2 أبوظبي الرياضية,
 ar:.أبوظبي.الرياضية.ae,ar: أبوظبي الرياضية,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/abudhabisportshdr/active/208e52ee8e33007aff211b097204378f.png
 ar:.ستارز.بلاي.سبورتس.1.ae,ar: ستارز بلاي سبورتس 1,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplaysports1/active/ef4231c5fe16f3cbc97c7219a04ad7be.png
 ar:.أبوظبي.الرياضية.بريميوم.2.-.الدوري.الإيطالي.ae,ar: أبوظبي الرياضية بريميوم 2 - الدوري الإيطالي,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplaysports2/active/7f3318d8cd582c3e98cb7be5b3aabe19.png
@@ -791,7 +791,7 @@ ar:.كريكبز.1.ae,ar: كريكبز 1,https://starzplay-img-prod-ssl.akamaize
 ar:.كريكبز.2.ae,ar: كريكبز 2,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/criclife3-active.png
 ar:.قناة.الإمارات.ae,ar: قناة الإمارات,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnalemarattv/active/2b6092733df431e839de5e8b5acc5170.png
 ar:.قناة.أبوظبي.ae,ar: قناة أبوظبي,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnabudhabichannel/active/5053dc59a6720698c26127b27e5e2098.png
-ar:.ناشيونال.جيوغرافيك.أبوظبي.ae,ar: ناشيونال جيوغرافيك أبوظبي,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/nationalgeographicabudhabitv/active/28116b613c9c8ccbb1a27a47cc862b6c.png
+ar:.ناشيونال.جيوغرافيك.أبوظبي.ae,ar: ناشيونال جيوغرافيك أبوظبي,
 ar:.2M.Monde.ae,ar: 2M Monde,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/2mmondetv-active.png
 ar:.إي.جونيور.ae,ar: إي جونيور,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/e-junior/active/c9230b8eb40375d23c8217af7307003f.png
 ar:.قناة.ماجد.ae,ar: قناة ماجد,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnmajidtv/active/5163ffff9fd071945b7d1c2691be5582.png
@@ -824,7 +824,7 @@ ar:.دازن.رينغسايد.ae,ar: دازن رينغسايد,
 ar:.ستارزبلاي.رغبي.ae,ar: ستارزبلاي رغبي,
 ar:.فيفا+.ae,ar: فيفا+,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/fifaplus-active.png
 ar:.دوري.كيرالا.الممتاز.ae,ar: دوري كيرالا الممتاز,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/superleaguekerala/active/751c66af924f752bf5327a258b7dfc07.png
-ar:.قناة.بينونة.ae,ar: قناة بينونة,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/baynouahtv/active/8b723ad288abb23eeaf34ef4ab7e4f15.png
+ar:.قناة.بينونة.ae,ar: قناة بينونة,
 ar:.قناة.ياس.ae,ar: قناة ياس,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnyastv/active/bc02dafed731fb108be055d04e267342.png
 ar:.أبوظبي.فايت.ae,ar: أبوظبي فايت,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/adfight/active/148e429d490678b682f11eb5046f99ca.png
 ar:.كنال.دي.دراما.ae,ar: كنال دي دراما,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/kanalddrama/active/d1f21ca8367d4176212f2b5573950418.png
