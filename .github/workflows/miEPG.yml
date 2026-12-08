@@ -2,8 +2,7 @@ name: miEPG
 
 on:
   schedule:
-    - cron: '21 5 * * *'
-    - cron: '21 13 * * *'
+    - cron: '37 13 * * *'
   workflow_dispatch:
 permissions:
    contents: write
