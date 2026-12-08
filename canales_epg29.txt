@@ -712,7 +712,7 @@ en:.Rotana.Classic.ae,en: Rotana Classic,https://starzplay-img-prod-ssl.akamaize
 en:.Rotana.Comedy.ae,en: Rotana Comedy,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/rotanacomedy/active/c30fba551543a57259a2d90338ab3df0.png
 en:.Rotana.Drama.ae,en: Rotana Drama,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/rotanadrama/active/94a2fae0a57c87b45b17f7ff2e4d8cd6.png
 en:.MBC+.e&amp;.ae,en: MBC+ e&amp;,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/mbcpluselife-active.png
-en:.STARZPLAY.Action.ae,en: STARZPLAY Action,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplayaction/active/ac5b839d7ddb2789cc746f2827a235c5.png
+en:.STARZPLAY.Action.ae,en: STARZPLAY Action,
 en:.STARZPLAY.Comedy.ae,en: STARZPLAY Comedy,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplaycomedy/active/aaf3fc7751df7d9b30bde82db1a6ca64.png
 en:.STARZPLAY.Series.ae,en: STARZPLAY Series,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplayseries/active/6f793faac4402a002db0df4e7c4434b1.png
 en:.Saudi.1.ae,en: Saudi 1,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/saudione-active.png
@@ -773,14 +773,14 @@ en:.That’s.80s.ae,en: That’s 80s,https://starzplay-img-prod-ssl.akamaized.ne
 en:.Pet.Club.TV.ae,en: Pet Club TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/petclub-active.png
 en:.That’s.70s.ae,en: That’s 70s,
 en:.Saudi.Quran.ae,en: Saudi Quran,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/sharjahtv-active.png
-en:.Quran.Kareem.ae,en: Quran Kareem,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnqurankareemfm/active/5854d3dee75f692abf2fc0fc8e63fcd0.png
-en:.Emarat.FM.ae,en: Emarat FM,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnemaratfm/active/a8624499b31abc1df6a28c9a9f3a9aad.png
-en:.Star.FM.ae,en: Star FM,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnstarfm/active/2b4d2de0a31e9dccfc6eb9a5ab68592a.png
-en:.Radio.2.ae,en: Radio 2,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnradio2fm/active/103f32c3b5ae0e6348f41abbed23817a.png
-en:.KADAK.FM.ae,en: KADAK FM,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnkadakfm/active/5e656ef71312fa2228b6b2364ae05dbd.png
-en:.Abu.Dhabi.Classic.FM.ae,en: Abu Dhabi Classic FM,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadclassicfm/active/46e65cc866962d1e72046d9202897c57.png
-en:.Radio.1.ae,en: Radio 1,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnradio1fm/active/c7bd6188415bd5192c0010b055b95d22.png
-en:.Abu.Dhabi.FM.ae,en: Abu Dhabi FM,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/abudhabifm/active/4c5b88c3228df5b7bacf91f69993e0bc.png
+en:.Quran.Kareem.ae,en: Quran Kareem,
+en:.Emarat.FM.ae,en: Emarat FM,
+en:.Star.FM.ae,en: Star FM,
+en:.Radio.2.ae,en: Radio 2,
+en:.KADAK.FM.ae,en: KADAK FM,
+en:.Abu.Dhabi.Classic.FM.ae,en: Abu Dhabi Classic FM,
+en:.Radio.1.ae,en: Radio 1,
+en:.Abu.Dhabi.FM.ae,en: Abu Dhabi FM,
 ar:.سكاي.نيوز.عربية.-.مباشر.ae,ar: سكاي نيوز عربية - مباشر,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/skynews/active/d8459747c839a7a4245dba1c26c69ed7.png
 ar:.1.أبوظبي.الرياضية.ae,ar: 1 أبوظبي الرياضية,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadsports1/active/05ec3a0dd0f04e36e25a7b6e4b8e90d8.png
 ar:.2.أبوظبي.الرياضية.ae,ar: 2 أبوظبي الرياضية,
@@ -833,7 +833,7 @@ ar:.روتانا.كلاسيك.ae,ar: روتانا كلاسيك,https://starzplay
 ar:.روتانا.كوميدي.ae,ar: روتانا كوميدي,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/rotanacomedy/active/c30fba551543a57259a2d90338ab3df0.png
 ar:.روتانا.دراما.ae,ar: روتانا دراما,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/rotanadrama/active/94a2fae0a57c87b45b17f7ff2e4d8cd6.png
 ar:.MBC+.e&amp;.ae,ar: MBC+ e&amp;,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/mbcpluselife-active.png
-ar:.ستارزبلاي.أكشن.ae,ar: ستارزبلاي أكشن,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplayaction/active/ac5b839d7ddb2789cc746f2827a235c5.png
+ar:.ستارزبلاي.أكشن.ae,ar: ستارزبلاي أكشن,
 ar:.ستارزبلاي.كوميدي.ae,ar: ستارزبلاي كوميدي,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplaycomedy/active/aaf3fc7751df7d9b30bde82db1a6ca64.png
 ar:.ستارزبلاي.سيريز.ae,ar: ستارزبلاي سيريز,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/starzplayseries/active/6f793faac4402a002db0df4e7c4434b1.png
 ar:.السعودية.1.ae,ar: السعودية 1,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/saudione-active.png
@@ -894,14 +894,14 @@ ar:.ذاتس.إيتيز.ae,ar: ذاتس إيتيز,https://starzplay-img-prod-ss
 ar:.برنامج.نادي.الحيوانات.الأليفة.التلفزيوني.ae,ar: برنامج نادي الحيوانات الأليفة التلفزيوني,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/petclub-active.png
 ar:.ذاتس.سيفنتيز.ae,ar: ذاتس سيفنتيز,
 ar:.القرآن.الكريم.السعودية.ae,ar: القرآن الكريم السعودية,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/sharjahtv-active.png
-ar:.قناة.القرآن.الكريم.ae,ar: قناة القرآن الكريم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnqurankareemfm/active/5854d3dee75f692abf2fc0fc8e63fcd0.png
-ar:.إذاعة.الإمارات.إف.إم.ae,ar: إذاعة الإمارات إف إم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnemaratfm/active/a8624499b31abc1df6a28c9a9f3a9aad.png
-ar:.ستار.إف.إم.ae,ar: ستار إف إم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnstarfm/active/2b4d2de0a31e9dccfc6eb9a5ab68592a.png
-ar:.راديو.2.ae,ar: راديو 2,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnradio2fm/active/103f32c3b5ae0e6348f41abbed23817a.png
-ar:.كدك.إف.إم.ae,ar: كدك إف إم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnkadakfm/active/5e656ef71312fa2228b6b2364ae05dbd.png
-ar:.أبوظبي.كلاسيك.إف.إم.ae,ar: أبوظبي كلاسيك إف إم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadclassicfm/active/46e65cc866962d1e72046d9202897c57.png
-ar:.راديو.1.ae,ar: راديو 1,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnradio1fm/active/c7bd6188415bd5192c0010b055b95d22.png
-ar:.إذاعة.أبوظبي.إف.إم.ae,ar: إذاعة أبوظبي إف إم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/abudhabifm/active/4c5b88c3228df5b7bacf91f69993e0bc.png
+ar:.قناة.القرآن.الكريم.ae,ar: قناة القرآن الكريم,
+ar:.إذاعة.الإمارات.إف.إم.ae,ar: إذاعة الإمارات إف إم,
+ar:.ستار.إف.إم.ae,ar: ستار إف إم,
+ar:.راديو.2.ae,ar: راديو 2,
+ar:.كدك.إف.إم.ae,ar: كدك إف إم,
+ar:.أبوظبي.كلاسيك.إف.إم.ae,ar: أبوظبي كلاسيك إف إم,
+ar:.راديو.1.ae,ar: راديو 1,
+ar:.إذاعة.أبوظبي.إف.إم.ae,ar: إذاعة أبوظبي إف إم,
 Dubai.ae,Dubai,https://dmi-vod-prod.akamaized.net/images/channels_transparent/DTV_1280x720.png
 Sama.Dubai.ae,Sama Dubai,https://dmi-vod-prod.akamaized.net/images/channels_transparent/SamaTV_1280x720.png
 Dubai.Sports.2.ae,Dubai Sports 2,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Dsports_2_1280x720.png

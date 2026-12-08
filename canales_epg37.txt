@@ -4,28 +4,6 @@ EnglishClubTV.si,English Club TV.si,https://images.open-epg.com/6197.png
 VH1ClassicUSA.gt,VH1 Classic USA.gt,https://images.open-epg.com/18896.png
 EnglishClubTV.fi,English Club TV.fi,https://images.open-epg.com/25516657.png
 ElGourmet.mx,El Gourmet.mx,https://images.open-epg.com/20632628.png
-StarTVE.fr,Star TVE.fr,https://images.open-epg.com/x1877.png
-EnglishClub.lt,English Club.lt,https://images.open-epg.com/19562856.png
-ArmoniaTeVeSana.es,Armonía TeVe Sana.es,https://images.open-epg.com/4932.png
-CanalParlamento.es,Canal Parlamento.es,https://images.open-epg.com/17504.png
-CookingPanda.es,Cooking Panda.es,https://images.open-epg.com/4976.png
-CURIOSITYNow.es,CURIOSITY Now.es,https://images.open-epg.com/18549625.png
-DFBPlayTV.es,DFB Play TV.es,https://images.open-epg.com/18549676.png
-Djazz.es,Djazz.es,https://images.open-epg.com/nologo.png
-FilmYCo.es,Film&amp;Co.es,https://images.open-epg.com/5016.png
-InglesTotal.es,Inglés Total.es,https://images.open-epg.com/5031.png
-ITAAvanzado.es,ITA | Avanzado.es,https://images.open-epg.com/5034.png
-ITAIntermedio.es,ITA | Intermedio.es,https://images.open-epg.com/5035.png
-ITAPrincipiante.es,ITA | Principiante.es,https://images.open-epg.com/5036.png
-NOW70s.es,NOW 70&apos;s.es,https://images.open-epg.com/5068.png
-NOW80s.es,NOW 80&apos;s.es,https://images.open-epg.com/5069.png
-OficiosPerdidos.es,Oficios perdidos.es,https://images.open-epg.com/5073.png
-SinFiltros.es,Sin Filtros.es,https://images.open-epg.com/5111.png
-VaughanTV.es,Vaughan TV.es,https://images.open-epg.com/nologo.png
-ViajesYSabores.es,Viajes y Sabores.es,https://images.open-epg.com/nologo.png
-ElGourmet.ar,El Gourmet.ar,https://images.open-epg.com/35622.png
-NBATV.ar,NBA TV.ar,https://images.open-epg.com/16782361.png
-TeleSUR.ar,TeleSUR.ar,https://images.open-epg.com/25850.png
 Baywatch.uk,Baywatch.uk,https://images.open-epg.com/19029.png
 BBCFour.uk,BBC Four.uk,https://images.open-epg.com/x373.png
 BBCNews.uk,BBC News.uk,https://images.open-epg.com/x374.png
@@ -44,3 +22,27 @@ ITVQuiz.uk,ITV Quiz.uk,https://images.open-epg.com/x384.png
 LaLigaTV.uk,La Liga TV.uk,https://images.open-epg.com/x515.png
 Now70s.uk,Now 70s.uk,https://images.open-epg.com/16165.png
 Now80s.uk,Now 80s.uk,https://images.open-epg.com/16166.png
+ArmoniaTeVeSana.es,Armonía TeVe Sana.es,https://images.open-epg.com/4932.png
+CanalParlamento.es,Canal Parlamento.es,https://images.open-epg.com/17504.png
+CookingPanda.es,Cooking Panda.es,https://images.open-epg.com/4976.png
+CURIOSITYNow.es,CURIOSITY Now.es,https://images.open-epg.com/18549625.png
+DFBPlayTV.es,DFB Play TV.es,https://images.open-epg.com/18549676.png
+Djazz.es,Djazz.es,https://images.open-epg.com/nologo.png
+FilmYCo.es,Film&amp;Co.es,https://images.open-epg.com/5016.png
+InglesTotal.es,Inglés Total.es,https://images.open-epg.com/5031.png
+ITAAvanzado.es,ITA | Avanzado.es,https://images.open-epg.com/5034.png
+ITAIntermedio.es,ITA | Intermedio.es,https://images.open-epg.com/5035.png
+ITAPrincipiante.es,ITA | Principiante.es,https://images.open-epg.com/5036.png
+NOW70s.es,NOW 70&apos;s.es,https://images.open-epg.com/5068.png
+NOW80s.es,NOW 80&apos;s.es,https://images.open-epg.com/5069.png
+OficiosPerdidos.es,Oficios perdidos.es,https://images.open-epg.com/5073.png
+SinFiltros.es,Sin Filtros.es,https://images.open-epg.com/5111.png
+VaughanTV.es,Vaughan TV.es,https://images.open-epg.com/nologo.png
+ViajesYSabores.es,Viajes y Sabores.es,https://images.open-epg.com/nologo.png
+EnglishClub.lt,English Club.lt,https://images.open-epg.com/19562856.png
+StarTVE.fr,Star TVE.fr,https://images.open-epg.com/x1877.png
+ElGourmet.ar,El Gourmet.ar,https://images.open-epg.com/35622.png
+NBATV.ar,NBA TV.ar,https://images.open-epg.com/16782361.png
+TeleSUR.ar,TeleSUR.ar,https://images.open-epg.com/25850.png
+HolidaycapesbyStingray.in,Holidaycapes by Stingray.in,https://images.open-epg.com/19790562.png
+StingrayHolidayHits.us,Stingray Holiday Hits.us,https://images.open-epg.com/nologo.png

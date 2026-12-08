@@ -48,7 +48,7 @@ Discovery.Channel.HD.sk,Discovery Channel HD,https://files.cdn.magio.tv/tv_logos
 Disney.Channel.sk,Disney Channel,https://files.cdn.magio.tv/tv_logos/disney-channel-hd.png
 Doma.HD.sk,Doma HD,https://files.cdn.magio.tv/tv_logos/doma-hd.png
 Dorcel.TV.HD.sk,Dorcel TV HD,https://files.cdn.magio.tv/tv_logos/dorcel-tv-hd.png
-Duck.TV.HD.sk,Duck TV HD,https://files.cdn.magio.tv/tv_logos/duck-tv-hd.png
+Duck.TV.HD.sk,Duck TV HD,
 Duna.HD.sk,Duna HD,https://files.cdn.magio.tv/tv_logos/duna-hd.png
 Duna.World.HD.sk,Duna World HD,https://files.cdn.magio.tv/tv_logos/duna-world-hd.png
 Dusk.TV.sk,Dusk TV,https://files.cdn.magio.tv/tv_logos/dusk-tv.png
