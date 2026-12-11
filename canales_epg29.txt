@@ -699,7 +699,7 @@ en:.STARZPLAY.Cricket.ae,en: STARZPLAY Cricket,https://starzplay-img-prod-ssl.ak
 en:.STARZPLAY.Golf.ae,en: STARZPLAY Golf,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/golflife-active.png
 en:.AD.Sports.Extra.ae,en: AD Sports Extra,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/adsportsasia2-active.png
 en:.Red.Bull.TV.Live.ae,en: Red Bull TV Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/Redbull-Colored.png
-en:.DAZN.Ringside.ae,en: DAZN Ringside,
+en:.DAZN.Ringside.ae,en: DAZN Ringside,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/dazncombat-active.png
 en:.StarzPlay.Rugby.ae,en: StarzPlay Rugby,
 en:.FIFA+.Live.ae,en: FIFA+ Live,
 en:.Super.League.Kerala.ae,en: Super League Kerala,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/superleaguekerala/active/751c66af924f752bf5327a258b7dfc07.png
@@ -765,8 +765,8 @@ en:.Zee.Aflam.-.Live.ae,en: Zee Aflam - Live,https://starzplay-img-prod-ssl.akam
 en:.Rotana.Cinema.KSA.ae,en: Rotana Cinema KSA,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/rotanacinemaksa/active/f5eac282ac0d1b54d7ec9e8bc3ff0ee0.png
 en:.Rotana.Cinema.Egypt.ae,en: Rotana Cinema Egypt,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/rotanacinemaegypt/active/bdfeccb2a06631affbc6c40489ef8a05.png
 en:.K.Music.-.Live.ae,en: K Music - Live,
-en:.CGTN.Discovering.China.ae,en: CGTN Discovering China,
-en:.CGTN.China.Travel.ae,en: CGTN China Travel,
+en:.CGTN.Discovering.China.ae,en: CGTN Discovering China,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/ctgndiscoveringchina/active/36d95c97435ea7bccc65b6055e870e71.png
+en:.CGTN.China.Travel.ae,en: CGTN China Travel,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/cgtnchinatravel/active/81b6e3f487603b8c42152a464da36103.png
 en:.Concerto.TV.ae,en: Concerto TV,
 en:.That's.Rock.ae,en: That's Rock,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/nowrock-active.png
 en:.That’s.80s.ae,en: That’s 80s,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/now80s-active.png
@@ -820,7 +820,7 @@ ar:.ستارزبلاي.كريكيت.ae,ar: ستارزبلاي كريكيت,https
 ar:.ستارزبلاي.جولف.ae,ar: ستارزبلاي جولف,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/golflife-active.png
 ar:.أبوظبي.الرياضية.إكسترا.ae,ar: أبوظبي الرياضية إكسترا,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/adsportsasia2-active.png
 ar:.Red.Bull.TV.Live.ae,ar: Red Bull TV Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/Redbull-Colored.png
-ar:.دازن.رينغسايد.ae,ar: دازن رينغسايد,
+ar:.دازن.رينغسايد.ae,ar: دازن رينغسايد,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/dazncombat-active.png
 ar:.ستارزبلاي.رغبي.ae,ar: ستارزبلاي رغبي,
 ar:.فيفا+.ae,ar: فيفا+,
 ar:.دوري.كيرالا.الممتاز.ae,ar: دوري كيرالا الممتاز,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/superleaguekerala/active/751c66af924f752bf5327a258b7dfc07.png
@@ -886,8 +886,8 @@ ar:.زي.أفلام.-.مباشر.ae,ar: زي أفلام - مباشر,https://sta
 ar:.روتانا.سينما.السعودية.ae,ar: روتانا سينما السعودية,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/rotanacinemaksa/active/f5eac282ac0d1b54d7ec9e8bc3ff0ee0.png
 ar:.روتانا.سينما.مصر.ae,ar: روتانا سينما مصر,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/rotanacinemaegypt/active/bdfeccb2a06631affbc6c40489ef8a05.png
 ar:.كيه.ميوزيك.-.مباشر.ae,ar: كيه ميوزيك - مباشر,
-ar:.سي.جي.تي.ان.ديسكفرينغ.تشاينا.ae,ar: سي جي تي ان ديسكفرينغ تشاينا,
-ar:.سي.جي.تي.ان.تشاينا.ترافل.ae,ar: سي جي تي ان تشاينا ترافل,
+ar:.سي.جي.تي.ان.ديسكفرينغ.تشاينا.ae,ar: سي جي تي ان ديسكفرينغ تشاينا,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/ctgndiscoveringchina/active/36d95c97435ea7bccc65b6055e870e71.png
+ar:.سي.جي.تي.ان.تشاينا.ترافل.ae,ar: سي جي تي ان تشاينا ترافل,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/cgtnchinatravel/active/81b6e3f487603b8c42152a464da36103.png
 ar:.تلفزيون.كونشيرتو.ae,ar: تلفزيون كونشيرتو,
 ar:.ذاتس.روك.ae,ar: ذاتس روك,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/nowrock-active.png
 ar:.ذاتس.إيتيز.ae,ar: ذاتس إيتيز,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/now80s-active.png

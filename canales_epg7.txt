@@ -258,6 +258,7 @@
 6a1610bebdf296985fd95603-5ef51c802ddee5003f1c0225,Tastemade,https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8ccf64ea199095b2d5aab71b73a7ed1c.png
 6a1610bebdf296985fd95603-60d324f59adce5002c41dbc5,Stingray Naturescape,https://provider-static.plex.tv/epg/cms/production/c01ebda0-1d80-4935-ad6a-a5d3c3ef108e/Stingray-Naturescape_Logo_Lightrdx.png
 6a1610bebdf296985fd95603-66a2818ce1a2934adfe851e5,Paws &amp; Claws,https://provider-static.plex.tv/epg/cms/production/a5761270-da5c-4076-b49a-3f09876c7c7d/Paws_Claws_Logo_Dark_1500x1000.png
+6a1610bebdf296985fd95603-6b05af8966e9de778601dbae,Dogs Behaving Very Badly,https://provider-static.plex.tv/epg/cms/production/50bae5f3-8f97-4dd1-97c2-52c639305b36/Dogs_Behaving_Very_Badly_channel_logo_4c_1500x1000.png
 6a1610bebdf296985fd95603-693cbba358076a970420f597,Cesar's Pack Leader TV,https://provider-static.plex.tv/epg/cms/production/e24d3a4c-4948-4155-82c5-b7eec0fa50b8/Cesar_Logo_Transparent_WHTRDX.png
 6a1610bebdf296985fd95603-63fe7d7eb6312779f56504d3,Love Pets,https://provider-static.plex.tv/epg/cms/production/2cdf51b9-c535-4795-836d-ec1e97b124e9/PlexTV_LovePets_Logos-Primary-ForDarkBG_1500x1000_-_Rashmi_Palvannan.png
 6a1610bebdf296985fd95603-5f170d61b898490041b49369,The Pet Collective,https://provider-static.plex.tv/epg/cms/production/29129b53-2f46-425d-ac3f-3a76dc2d147f/TPC_PLEX_CHANNEL-LOGOS_WHITE.png
@@ -391,6 +392,11 @@
 6a1610bebdf296985fd95603-5efe1de6e0b3f5003f5d9f88,The Bob Ross Channel,https://provider-static.plex.tv/2/epg/channels/logos/gracenote/280e5bc9b7e116f901b3258fea16c453.png
 6a1610bebdf296985fd95603-5fc706038aba71002d8b7c8e,GolfPass,https://provider-static.plex.tv/epg/cms/production/8639a81b-d79c-4a70-8034-26edfb0e13bc/golfpass-fclogo-72-dpi-1500-x-1000-3-2-channel-logo-dark-plex-1.png
 6a1610bebdf296985fd95603-68b0af6097cf9742e13391a5,Yahoo! Sports Network,https://provider-static.plex.tv/epg/cms/production/1c2d21da-e88d-4886-b221-69213fad8260/YSN_1500x1000_logo_for_light_bgd_-_WHITETEXTs.png
+6a1610bebdf296985fd95603-6b184f8e49bc70a6ef3f8331,Locked On Sports Today,https://provider-static.plex.tv/epg/cms/production/ddd17ccb-a4bc-4a32-9d56-6d78d986fc6a/LOST-Logo_Full_-_Ross_Jackson_ColorTDFC.png
+6a1610bebdf296985fd95603-6b1850ed49bc70a6ef3f8333,Locked On College Sports,https://provider-static.plex.tv/epg/cms/production/c5b52de7-d541-4fc4-9080-95dd2a1bc23a/CS-KO_-_Ross_JacksonWHITERDX.png
+6a1610bebdf296985fd95603-6b1855a049bc70a6ef3f833c,Locked On NBA,https://provider-static.plex.tv/epg/cms/production/43272d2e-0aa6-40b9-9289-412cc18a11e4/NBA-Logo_-_Ross_Jackson_color_whiteRDX.png
+6a1610bebdf296985fd95603-6b18590649bc70a6ef3f8342,Locked On SEC,https://provider-static.plex.tv/epg/cms/production/e2da4e9e-7426-426f-9946-93843f245c14/SEC-Logo_-_Ross_JacksonWhte_colorRDX.png
+6a1610bebdf296985fd95603-6b1853cf49bc70a6ef3f8339,Locked On MLB,https://provider-static.plex.tv/epg/cms/production/669249dd-11ac-40d6-8721-5d48feab35c5/MLB-Logo_-_Ross_Jackson_color_whte_textRDX.png
 6a1610bebdf296985fd95603-63068b870bbec3b06755a0ee,Classic Doctor Who,https://provider-static.plex.tv/epg/cms/production/898a6ea0-15c2-476e-a7a9-18bbe0aa6e0e/PLEX_DOCTOR_WHO_CLASSIC_Logo_Light_1500X1000.png
 6a1610bebdf296985fd95603-680ad9f73f3c406c06d7392b,Cowboy+ Sports,https://provider-static.plex.tv/epg/cms/production/f9129e12-83ad-45ee-9429-6ad91a9041d6/C_S_WhiteLogo_1500x1000.png
 6a1610bebdf296985fd95603-66ad6025cb5d3b7fb5011c2d,CNN Originals,https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png
@@ -797,6 +803,7 @@
 697140a85d851f5e69414688-666e1a2bce73ed6023b55a13,Jade Fever,https://provider-static.plex.tv/epg/cms/production/abef57ed-8084-4da0-bf57-cf52edf919f7/channel_logo_1500x1000_light.png.png
 697140a85d851f5e69414688-6578e7b5eef129f30fb38df7,Operation Repo,https://provider-static.plex.tv/epg/cms/production/9ea6fcd5-6337-4609-8b7c-290b0eb74c65/Oprepo_logo_-_James_PatrickRDX.png
 697140a85d851f5e69414688-6707dc42da81682f2d1e6846,Sheriffs: El Dorado County,https://provider-static.plex.tv/epg/cms/production/ea9a1621-fb9e-4c60-b8c4-57d57a8a12df/SheriffsElDoradoCounty_Color_Logo_wht_TXT_RDX.png
+697140a85d851f5e69414688-69ae550d4f342aa128c21ac6,Live PD Presents,https://provider-static.plex.tv/epg/cms/production/3b4d8729-0474-49a1-84a0-e3cf36804ce3/Live_PD_Presents_Channel_Logo_All_White_RDX__1_.png
 697140a85d851f5e69414688-6615360a8423b8d7e61a099c,Crime Scene TV,https://provider-static.plex.tv/epg/cms/production/15c628ca-8ef6-4074-873c-8f491ed51f55/crime_scene_tv_white.png
 697140a85d851f5e69414688-682dfbf4dfc9c452b8f98428,Homeful,https://provider-static.plex.tv/epg/cms/production/df0c8122-ce9c-4ef8-b278-546a7ed303ef/Plex_Homeful_Logo-white_1500x1000_-_Nerissa_Jones.png
 697140a85d851f5e69414688-5eea71d65252710041e0ccbc,The Reuters 60,https://provider-static.plex.tv/epg/cms/production/8cf9c131-2d92-4d91-86b1-22ef458d703f/reuters_reutersnow_1RDX.png
@@ -1019,6 +1026,7 @@
 5e20b730f2f8d5003d739db7-63584cf6d3a668f1cafc1f9f,Real Crime,https://provider-static.plex.tv/epg/cms/production/cee60fe2-2259-4836-8b99-6a0bd1dbf98b/Real_Crime_Logo_White_-_Simon_Tuquabo.png
 5e20b730f2f8d5003d739db7-64e43cfe200cd2f67473e0d6,True Crime Now,https://provider-static.plex.tv/epg/cms/production/c337bb5b-7a7a-4207-88f0-0e83f995582d/true_crime_now_logordx_white.png
 5e20b730f2f8d5003d739db7-68e032fd8bbd79d66c631ab0,Relic Hunter,https://provider-static.plex.tv/epg/cms/production/6e7d9a4d-b050-4f83-979a-bbdf4d618198/FilmRise_RelicHunter_Logo_Color.png
+5e20b730f2f8d5003d739db7-69ae550d4f342aa128c21ac6,Live PD Presents,https://provider-static.plex.tv/epg/cms/production/3b4d8729-0474-49a1-84a0-e3cf36804ce3/Live_PD_Presents_Channel_Logo_All_White_RDX__1_.png
 5e20b730f2f8d5003d739db7-6a6cfd2e8f82b5f5c3fc7c35,Homicide Hunter,https://provider-static.plex.tv/epg/cms/production/846eafad-94d0-41b3-944d-dd5e4ac77fcd/HH_WHITE_1500x1000.png
 5e20b730f2f8d5003d739db7-66469eecdad45e1759c1c06b,PBS Science,https://provider-static.plex.tv/epg/cms/production/98120494-d8ce-4851-9567-b0a22d1135ad/PBS_Science_Logo_Horizontal_WhiteBlue_1500x1000_-_Jaszmine_RayRDX.png
 5e20b730f2f8d5003d739db7-671ab65359ad9a223f0a5dc3,American Crime Channel,https://provider-static.plex.tv/epg/cms/production/5d4ac35c-dd3f-4f56-a272-41ebfe3477a9/american_crime_channel_dark_logo_-_Kam_JeyRDXV2.png
