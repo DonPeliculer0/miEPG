@@ -66,7 +66,7 @@ Horse.TV.HD.it,Horse TV HD,https://guidatv.sky.it/logo/5290horsetvhd_Light_Fit.p
 BIKE.it,BIKE,
 ACI.Sport.Tv.it,ACI Sport Tv,https://guidatv.sky.it/logo/445sporttv_Light_Fit.png?tr=n-logo_80
 Milan.TV.it,Milan TV,https://guidatv.sky.it/logo/261milantv_Light_Fit.png?checksum=b78acf3bc981bb6d87c595b24540e7dc?tr=n-logo_80
-Inter.TV.it,Inter TV,https://guidatv.sky.it/logo/487intertv_Light_Fit.png?checksum=3e72d3b0f67c78debf143812729c442d?tr=n-logo_80
+Inter.TV.it,Inter TV,
 CACCIA.e.Pesca.it,CACCIA e Pesca,https://guidatv.sky.it/logo/344cacciaepesca_Light_Fit.png?checksum=26abc2dcd1a555b19172485e63873fa0?tr=n-logo_80
 Caccia.e.PESCA.it,Caccia e PESCA,https://guidatv.sky.it/logo/350cacciaepesca_Light_Fit.png?checksum=2c27f7a1c4dbecd7801362884f16078d?tr=n-logo_80
 Discovery.+1.it,Discovery +1,
@@ -194,3 +194,4 @@ Sky.Sport.24.it,Sky Sport 24,https://abc.doas.top/picons/sky-sport24-it.png
 Super!.it,Super!,https://guidatv.sky.it/logo/421super_Light_Fit.png?checksum=306fe7e2-fe34-43a1-9fd5-5967814574eb?tr=n-logo_80
 Sky.Collection.it,Sky Collection,
 Sportitalia.HD.it,Sportitalia HD,https://staticqbr-ch-prod.prod.cdn.dmdsdp.com/image-service/intent/SV09724/channelLogo?type=channel
+Sky.Voices.it,Sky Voices,https://guidatv.sky.it/logo/567skyvoices_Light_Fit.png?checksum=cb84ec6d-faee-435c-b515-f860620de638?tr=n-logo_80
