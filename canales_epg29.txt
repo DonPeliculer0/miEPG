@@ -701,7 +701,7 @@ en:.AD.Sports.Extra.ae,en: AD Sports Extra,https://starzplay-img-prod-ssl.akamai
 en:.Red.Bull.TV.Live.ae,en: Red Bull TV Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/Redbull-Colored.png
 en:.DAZN.Ringside.ae,en: DAZN Ringside,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/dazncombat-active.png
 en:.StarzPlay.Rugby.ae,en: StarzPlay Rugby,
-en:.FIFA+.Live.ae,en: FIFA+ Live,
+en:.FIFA+.Live.ae,en: FIFA+ Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/fifaplus-active.png
 en:.Super.League.Kerala.ae,en: Super League Kerala,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/superleaguekerala/active/751c66af924f752bf5327a258b7dfc07.png
 en:.Baynounah.TV.ae,en: Baynounah TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/baynouahtv/active/8b723ad288abb23eeaf34ef4ab7e4f15.png
 en:.Yas.ae,en: Yas,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnyastv/active/bc02dafed731fb108be055d04e267342.png
@@ -822,7 +822,7 @@ ar:.أبوظبي.الرياضية.إكسترا.ae,ar: أبوظبي الرياض�
 ar:.Red.Bull.TV.Live.ae,ar: Red Bull TV Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/Redbull-Colored.png
 ar:.دازن.رينغسايد.ae,ar: دازن رينغسايد,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/dazncombat-active.png
 ar:.ستارزبلاي.رغبي.ae,ar: ستارزبلاي رغبي,
-ar:.فيفا+.ae,ar: فيفا+,
+ar:.فيفا+.ae,ar: فيفا+,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/fifaplus-active.png
 ar:.دوري.كيرالا.الممتاز.ae,ar: دوري كيرالا الممتاز,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/superleaguekerala/active/751c66af924f752bf5327a258b7dfc07.png
 ar:.قناة.بينونة.ae,ar: قناة بينونة,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/baynouahtv/active/8b723ad288abb23eeaf34ef4ab7e4f15.png
 ar:.قناة.ياس.ae,ar: قناة ياس,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnyastv/active/bc02dafed731fb108be055d04e267342.png
