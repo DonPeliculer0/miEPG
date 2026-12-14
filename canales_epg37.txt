@@ -8,8 +8,8 @@ EnglishClubTV.fi,English Club TV.fi,https://images.open-epg.com/25516657.png
 VH1ClassicUSA.gt,VH1 Classic USA.gt,https://images.open-epg.com/18896.png
 ElGourmet.mx,El Gourmet.mx,https://images.open-epg.com/18727.png
 EnglishClub.lt,English Club.lt,https://images.open-epg.com/19562856.png
-StarTVE.fr,Star TVE.fr,https://images.open-epg.com/x1877.png
 StingrayHolidayHits.us,Stingray Holiday Hits.us,https://images.open-epg.com/nologo.png
+StarTVE.fr,Star TVE.fr,https://images.open-epg.com/x1877.png
 HolidaycapesbyStingray.in,Holidaycapes by Stingray.in,https://images.open-epg.com/19790562.png
 ArmoniaTeVeSana.es,Armonía TeVe Sana.es,https://images.open-epg.com/4932.png
 CanalParlamento.es,Canal Parlamento.es,https://images.open-epg.com/17504.png
