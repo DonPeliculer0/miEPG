@@ -1431,9 +1431,9 @@
 633dc392e0282400071b0d39,Beyblade,https://images.pluto.tv/channels/633dc392e0282400071b0d39/colorLogoPNG.png
 66b26681d2d50d00083abe8b,Inuyasha,https://images.pluto.tv/channels/66b26681d2d50d00083abe8b/colorLogoPNG.png
 624b1c8d4321e200073ee421,One Piece,https://images.pluto.tv/channels/624b1c8d4321e200073ee421/colorLogoPNG.png
-5f12141b146d760007934ea7,Pluto TV Junior,https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG_1797261242312.png
-5f1214a637c6fd00079c652f,Pluto TV Kids,https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG_1797261057551.png
-66c8cae7fed35b0008580ec0,Pluto TV Kids Club,https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG_1797261143796.png
+5f12141b146d760007934ea7,Pluto TV Junior,https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG_1797373482684.png
+5f1214a637c6fd00079c652f,Pluto TV Kids,https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG_1797373331847.png
+66c8cae7fed35b0008580ec0,Pluto TV Kids Club,https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG_1797373410070.png
 5f997e44949bc70007a6941e,Turma da Mônica,https://images.pluto.tv/channels/5f997e44949bc70007a6941e/colorLogoPNG_1786485992908.png
 5f5c216df68f920007888315,O Reino Infantil,https://images.pluto.tv/channels/5f5c216df68f920007888315/colorLogoPNG.png
 63221bafdc6e110007b50270,Oggy e as Baratas Tontas,https://images.pluto.tv/channels/63221bafdc6e110007b50270/colorLogoPNG.png
@@ -1442,7 +1442,7 @@
 63da6bcd60bc8f0008a5d364,Baby Shark TV,https://images.pluto.tv/channels/63da6bcd60bc8f0008a5d364/colorLogoPNG.png
 645951c0e94c38000802d2cb,Nickelodeon Toons,https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png
 6824ce10c5d53e1351ceb8d1,Nickelodeon Clássico,https://images.pluto.tv/channels/6824ce10c5d53e1351ceb8d1/colorLogoPNG_1792528439389.png
-62545c0b002f4b0007688b61,Bob Esponja Calça Quadrada,https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG_1797260988132.png
+62545c0b002f4b0007688b61,Bob Esponja Calça Quadrada,https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG_1797373259073.png
 63221e41af69b500076f84e7,Os Padrinhos Mágicos,https://images.pluto.tv/channels/63221e41af69b500076f84e7/colorLogoPNG.png
 63dd5c904e83e700088fb68a,As Tartarugas Ninja,https://images.pluto.tv/channels/63dd5c904e83e700088fb68a/colorLogoPNG_1768926936698.png
 6759eeb1bd523200083b4f29,Avatar: A lenda de Aang,https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png
@@ -1454,7 +1454,7 @@
 620ff46e0a576e0007dc2f89,Nickelodeon iCarly,https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png
 5ffcc5130fd98c0007f2e216,Kenan &amp; Kel,https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoPNG.png
 5dcde437229eff00091b6c30,Pluto TV Cine Estelar,https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1796073993642.png
-5dcb62e63d4d8f0009f36881,Pluto TV Cine Acción,https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1760378798093.png
+5dcb62e63d4d8f0009f36881,Pluto TV Cine Acción,https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1797373848954.png
 5e972a21ad709d00074195ba,Estrellas de Acción,https://images.pluto.tv/channels/5e972a21ad709d00074195ba/colorLogoPNG.png
 61b793ccf571b80007b7a610,Adrenalina Pura TV,https://images.pluto.tv/channels/61b793ccf571b80007b7a610/colorLogoPNG.png
 5dcdde78f080d900098550e4,Pluto TV Cine Comedia,https://images.pluto.tv/channels/5dcdde78f080d900098550e4/colorLogoPNG_1762281945243.png
@@ -2958,7 +2958,7 @@
 6391cef9edb23c0008598cee,The Nanny,https://images.pluto.tv/channels/6391cef9edb23c0008598cee/colorLogoPNG.png
 686d0130ed17cf4c902cbd19,The Nanny &amp; Mr Sheffield - A Fine Romance,https://images.pluto.tv/channels/686d0130ed17cf4c902cbd19/colorLogoPNG_1759130742330.png
 5dcde437229eff00091b6c30,Pluto TV Cine Estelar,https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1796073993642.png
-5dcb62e63d4d8f0009f36881,Pluto TV Cine Acción,https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1760378798093.png
+5dcb62e63d4d8f0009f36881,Pluto TV Cine Acción,https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1797373848954.png
 5e972a21ad709d00074195ba,Estrellas de Acción,https://images.pluto.tv/channels/5e972a21ad709d00074195ba/colorLogoPNG.png
 61b793ccf571b80007b7a610,Adrenalina Pura TV,https://images.pluto.tv/channels/61b793ccf571b80007b7a610/colorLogoPNG.png
 5dcdde78f080d900098550e4,Pluto TV Cine Comedia,https://images.pluto.tv/channels/5dcdde78f080d900098550e4/colorLogoPNG_1762281945243.png
