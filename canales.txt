@@ -573,6 +573,7 @@ RTVE_Conciertos_R3.TV,RTVE_Conciertos_R3.TV
 RTVE_En_Play.TV,RTVE_En_Play.TV
 RTVE_PopUp.TV,RTVE_PopUp.TV,
 RTVE_PopUp2.TV,RTVE_PopUp2.TV
+RTVE_PopUp3.TV,RTVE_PopUp3.TV
 RNE.TV,RNE.TV
 Atreseries.us2,Atreseries Internacional
 Antena.3.Internacional.us2,Antena 3 Internacional
