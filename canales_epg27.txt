@@ -33,7 +33,7 @@ BLOOMBERG.HD.uy,BLOOMBERG HD,
 C5N..uy,C5N,http://resources.nuevosiglo.com.uy/reportv/img/senales/709.svg
 CAMPO.RURAL.TV.HD..uy,CAMPO RURAL TV HD,http://resources.nuevosiglo.com.uy/reportv/img/senales/8222.svg
 CANAL.10.HD.uy,CANAL 10 HD,https://www.reportv.com.ar/buscador/img/Logos/1988476719.jpg
-CANAL.11.HD.uy,CANAL 11 HD,
+CANAL.11.HD.uy,CANAL 11 HD,https://www.reportv.com.ar/buscador/img/Logos/1901907.jpg
 CANAL.12.HD.uy,CANAL 12 HD,https://www.reportv.com.ar/buscador/img/Logos/30158345.jpg
 CANAL.24.HS..uy,CANAL 24 HS,http://resources.nuevosiglo.com.uy/reportv/img/senales/281.svg
 CANAL.24.HS.uy,CANAL 24 HS,https://www.reportv.com.ar/buscador/img/Logos/3061075.jpg
