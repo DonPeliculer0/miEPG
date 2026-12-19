@@ -157,7 +157,7 @@ A.Bola.TV.pt,A Bola TV,https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%
 Daystar.Español.pt,Daystar Español,https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FDAYSTAREN.png&amp;profile=ott_16_220x64&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&amp;format=image/png.pt
 Daystar.pt,Daystar,
 Canal.Convidado.pt,Canal Convidado,https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FCCONV.png&amp;profile=ott_16_220x64&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&amp;format=image/png.pt
-Conta.Lá.pt,Conta Lá,https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FCONTALA1PP.png&amp;profile=ott_16_220x64&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&amp;format=image/png.pt
+Conta.Lá.pt,Conta Lá,
 ARTE.(Deutsch).pt,ARTE (Deutsch),https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FARTEDE.png&amp;profile=ott_16_220x64&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&amp;format=image/png.pt
 RTP.Internacional.pt,RTP Internacional,
 Real.Madrid.TV.pt,Real Madrid TV,
