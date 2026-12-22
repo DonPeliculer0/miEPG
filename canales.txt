@@ -566,6 +566,7 @@ RTVE_Promesa.TV,RTVE_Promesa.TV
 ES3300006QL,RTVE La Promesa (Samsung TV)
 ES33000036Q,RTVE La Moderna (Samsung TV)
 RTVE_Cocina.TV,RTVE_Cocina.TV
+Cocina,RTVE_Cocina.TV
 ES33000079W,RTVE Cocina (Samsung TV)
 ES3300004P0,RTVE Saber y Ganar (Samsung TV)
 La Revuelta,La Revuelta
@@ -574,6 +575,8 @@ RTVE_En_Play.TV,RTVE_En_Play.TV
 RTVE_PopUp.TV,RTVE_PopUp.TV,
 RTVE_PopUp2.TV,RTVE_PopUp2.TV
 RTVE_PopUp3.TV,RTVE_PopUp3.TV
+70 años,RTVE_PopUp2.TV
+Navidad,RTVE_PopUp3.TV
 RNE.TV,RNE.TV
 Atreseries.us2,Atreseries Internacional
 Antena.3.Internacional.us2,Antena 3 Internacional
