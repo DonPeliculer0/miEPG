@@ -577,6 +577,7 @@ RTVE_PopUp2.TV,RTVE_PopUp2.TV
 RTVE_PopUp3.TV,RTVE_PopUp3.TV
 70 años,RTVE_PopUp2.TV
 Navidad,RTVE_PopUp3.TV
+Somos Cine,RTVE_SomosCine.TV
 RNE.TV,RNE.TV
 Atreseries.us2,Atreseries Internacional
 Antena.3.Internacional.us2,Antena 3 Internacional
