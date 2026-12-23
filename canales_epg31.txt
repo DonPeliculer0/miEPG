@@ -144,3 +144,4 @@ RTPI.za,RTPI,https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage
 TV5.Monde.Afrique.za,TV5 Monde Afrique,https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TVK.png
 CCTV.4.za,CCTV 4,https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SHO.png
 TV.Mozambique.Internacional.(P).za,TV Mozambique Internacional (P),https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/TMI.png
+BBC.UKTV.za,BBC UKTV,https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/YHD.png

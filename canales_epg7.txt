@@ -307,7 +307,6 @@
 6a1610bebdf296985fd95603-6876f9be20555588ef322221,American Gladiators by MGM,https://provider-static.plex.tv/epg/cms/production/18f1bacd-6b37-4f59-acbf-f2ec32680589/AmericanGladiators_logo_dark_-_Carl_HoffelderRDX.png
 6a1610bebdf296985fd95603-64b710b44612b1f48e9ad31a,Classic Family Feud,https://provider-static.plex.tv/epg/cms/production/4a755121-3503-4036-9727-5a301db01c17/Plex_Classic_Family_Feud_Logo_1500x1000-Full_Color_-_Patty_Gopez.png
 6a1610bebdf296985fd95603-66ce3fc059062698a13c39e1,The Sherlock Holmes Channel,https://provider-static.plex.tv/epg/cms/production/c69f7df3-5f6d-4fa2-b111-0f96df7b7a07/SherlockHolmesChannelThe_Logo_White.png
-6a1610bebdf296985fd95603-6759a32270e41582b1b7a236,NESN NATION,https://provider-static.plex.tv/epg/cms/production/ccd78f14-bcae-425b-8e81-0570914550b0/NESN_Logo_WHTRDX2.png
 6a1610bebdf296985fd95603-5f0ff262d71dcb00449ec012,So... Real,https://provider-static.plex.tv/epg/cms/production/d92191a9-9c9b-47ff-8a73-1c5fb313e98d/SoREALChannel_logo_attribution_-_Souharddya_Basu.png
 6a1610bebdf296985fd95603-68b0b0d0f2989364c9c17265,MotoGP Channel,https://provider-static.plex.tv/epg/cms/production/d5b19340-b4d9-498d-8f89-2a69bc30fc4b/MotoGPChannel_1500x1000_logo_for_dark_bgd_-_Eddie_Hunter-Higgins.png
 6a1610bebdf296985fd95603-69cab85156654a7a82926dad,Speed Sport 1,https://provider-static.plex.tv/epg/cms/production/3897a520-f7e3-44f0-a18c-11687795059f/SPEED_SPORT_1_1500X1000_COLOR_LOGO_FOR_DARK_BACKGROUND.png
