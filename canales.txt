@@ -575,10 +575,17 @@ RTVE_En_Play.TV,RTVE_En_Play.TV
 RTVE_PopUp.TV,RTVE_PopUp.TV,
 RTVE_PopUp2.TV,RTVE_PopUp2.TV
 RTVE_PopUp3.TV,RTVE_PopUp3.TV
+RNE.TV,RNE.TV
 70 años,RTVE_PopUp2.TV
 Navidad,RTVE_PopUp3.TV
 Somos Cine,RTVE_SomosCine.TV
-RNE.TV,RNE.TV
+Al cielo con ella,Al cielo con ella
+Cocina,RTVE_Cocina.TV
+La Promesa,RTVE_Promesa.TV
+Somos Cine,RTVE_SomosCine.TV
+Cuéntame,RTVE_Cuentame.TV
+Los Conciertos de Radio 3,RTVE_Conciertos_R3.TV
+70 años,70 años
 Atreseries.us2,Atreseries Internacional
 Antena.3.Internacional.us2,Antena 3 Internacional
 Flooxer,Flooxer
