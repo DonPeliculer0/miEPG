@@ -1090,8 +1090,8 @@
 69776ce979545c21a1220bff,Star Trek: The Next Generation,https://images.pluto.tv/channels/69776ce979545c21a1220bff/colorLogoPNG_1769434849537.png
 66337ea1307fa300082c28a0,BVB-Frauen,https://images.pluto.tv/channels/66337ea1307fa300082c28a0/colorLogoPNG_1755794338808.png
 6a6a02dc05520fcba93df783,NFL Channel,https://images.pluto.tv/channels/6a6a02dc05520fcba93df783/colorLogoPNG_1785333546555.png
-64c109735dc1660008a4a2dc,Top Gear,https://images.pluto.tv/channels/64c109735dc1660008a4a2dc/colorLogoPNG.png
 6866525c8a412a0e95c438b4,Dyn Sport Mix,https://images.pluto.tv/channels/6866525c8a412a0e95c438b4/colorLogoPNG_1753770799796.png
+64c109735dc1660008a4a2dc,Top Gear,https://images.pluto.tv/channels/64c109735dc1660008a4a2dc/colorLogoPNG.png
 64afe50c5dc16600087f3227,DAZN Heldinnen x Pluto TV,https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png
 685aaec481c345899e4458bb,Dominance FC TV,https://images.pluto.tv/channels/685aaec481c345899e4458bb/colorLogoPNG_1750773594287.png
 6870c9333ffa5e0c914e9205,Tennis Channel,https://images.pluto.tv/channels/6870c9333ffa5e0c914e9205/colorLogoPNG_1756709434849.png
@@ -1111,8 +1111,8 @@
 646b14d0e1979c0008915a09,South Park: Kyle Collection,https://images.pluto.tv/channels/646b14d0e1979c0008915a09/colorLogoPNG.png
 646b150a15939400089e2702,South Park: Original Version,https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoPNG.png
 686cff3224918d4300fa542b,Stromberg,https://images.pluto.tv/channels/686cff3224918d4300fa542b/colorLogoPNG_1753976762248.png
-6ad9ddefad2a7ff10b4e72c8,TV TOTAL,https://images.pluto.tv/channels/6ad9ddefad2a7ff10b4e72c8/colorLogoPNG_1792663079896.png
 622f6e1e2792150007e0b2ff,Alle hassen Chris,https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png
+6ad9ddefad2a7ff10b4e72c8,TV TOTAL,https://images.pluto.tv/channels/6ad9ddefad2a7ff10b4e72c8/colorLogoPNG_1792663079896.png
 622f6faf65be650007f57aab,Hausmeister Krause,https://images.pluto.tv/channels/622f6faf65be650007f57aab/colorLogoPNG.png
 63763b405a978700078011a8,Voll daneben, voll im Leben,https://images.pluto.tv/channels/63763b405a978700078011a8/colorLogoPNG.png
 655ca57e4261ca00080b3a04,Anger Management,https://images.pluto.tv/channels/655ca57e4261ca00080b3a04/colorLogoPNG.png
@@ -1171,6 +1171,7 @@
 6447dea7e94c380008dba94c,Germany Shore,https://images.pluto.tv/channels/6447dea7e94c380008dba94c/colorLogoPNG.png
 5cffcf5686dfe15595fb3f56,MTV Teen Mom,https://images.pluto.tv/channels/5cffcf5686dfe15595fb3f56/colorLogoPNG_1750154727513.png
 5caf325764025859afdd6c4d,MTV Pluto TV,https://images.pluto.tv/channels/5caf325764025859afdd6c4d/colorLogoPNG_1797847842587.png
+66179238aec9680008126263,MTV Germany,https://images.pluto.tv/channels/66179238aec9680008126263/colorLogoPNG_1798043326650.png
 5caf330ea5068259a32320fd,MTV Ink Master,https://images.pluto.tv/channels/5caf330ea5068259a32320fd/colorLogoPNG_1783598886471.png
 5f9847fd513250000728a9a5,MTV Ridiculousness,https://images.pluto.tv/channels/5f9847fd513250000728a9a5/colorLogoPNG.png
 6ae0d2d16cf9bbab9965faf8,Jane the Virgin,https://images.pluto.tv/channels/6ae0d2d16cf9bbab9965faf8/colorLogoPNG_1794572902370.png
