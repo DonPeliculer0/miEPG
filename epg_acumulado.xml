@@ -188709,11 +188709,6 @@
       <value>M3</value>
     </rating>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="CNN en Español">
-    <title>Redacción</title>
-    <desc>Redaccion desde Buenos Aires presenta las principales historias de Estados Unidos y el mundo.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2235844602_0_20260928T124413328Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
-  </programme>
   <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="CNN en Español">
     <title>Redacción</title>
     <desc>Redaccion desde Buenos Aires presenta las principales historias de Estados Unidos y el mundo.</desc>
@@ -188742,6 +188737,11 @@
   <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="CNN en Español">
     <title>K-Todo: Una Serie Original de CNN</title>
     <desc>Puede que la barbacoa haya puesto a la cocina coreana en el mapa, pero es apenas una muestra de su gastronomía, caracterizada por una gran diversidad. Daniel Dae Kim explora el meteórico ascenso de la cultura culinaria coreana.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2235844602_0_20260928T124413328Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="CNN en Español">
+    <title>K-Todo: Una Serie Original de CNN</title>
+    <desc>Mientras la generación actual aspira a lucir como los impecables ídolos del K-pop, Daniel Dae Kim explora cómo el deseo de verse bien está profundamente arraigado en la sociedad coreana, impulsado por una rápida modernización y cambios políticos.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2235844602_0_20260928T124413328Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
   </programme>
   <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="CNN Headlines International">
@@ -207407,11 +207407,6 @@
         <title lang="en">Hit TV</title>
         <desc lang="en">Hit TV</desc>
     </programme>
-  <programme start="20261225173600 +0000" stop="20261225183900 +0000" channel="CLIPS dont lie">
-    <title>Especial Karol G</title>
-    <desc>Disfruta de los mejores hits de Karol G en una selección de videoclips con ritmo, flow y pura actitud.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2132577792_0_20260824T113214002Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-bx44l.jpeg"/>
-  </programme>
   <programme start="20261225183900 +0000" stop="20261225194400 +0000" channel="CLIPS dont lie">
     <title>Nuestros Clásicos</title>
     <desc>Grandes éxitos de siempre, canciones que dejaron huella.</desc>
@@ -207436,6 +207431,11 @@
     <title>Especial Karol G</title>
     <desc>Disfruta de los mejores hits de Karol G en una selección de videoclips con ritmo, flow y pura actitud.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2132577792_0_20260824T113214002Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-bx44l.jpeg"/>
+  </programme>
+  <programme start="20261226004900 +0000" stop="20261226015400 +0000" channel="CLIPS dont lie">
+    <title>Nuestros Clásicos</title>
+    <desc>Grandes éxitos de siempre, canciones que dejaron huella.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2321620561_0_20261027T061906262Z_123_imageprocessorclient-tvplus-linear-b5879c6c6-ppwdq.jpeg"/>
   </programme>
   <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="MTV Spankin New">
     <title>MTV Spankin' New</title>
@@ -211461,11 +211461,6 @@
         <title lang="en">XITE 90s Throwback</title>
         <desc lang="en">XITE 90s Throwback</desc>
     </programme>
-  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Vevo Latino">
-    <title>Lo Más Pegao</title>
-    <desc>Los mayores éxitos de la música latina. Todo lo que suena en la radio, en las discotecas y ahora también en el salón de tu casa!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732558_0_20260903T193609154Z_34_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png"/>
-  </programme>
   <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="Vevo Latino">
     <title>Clásicos Latinos</title>
     <desc>Los temazos más top de los 2000 y 2010, en tres horas de reggaetón y música latina para que no puedas parar de bailar y cantar.</desc>
@@ -211496,10 +211491,10 @@
     <desc>Lo más duro de la escena en dos horas de puro sonido urbano. ¡Calienta motores!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732548_2_20260903T193609083Z_24_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png"/>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Vevo Retro">
-    <title>Generación Pop</title>
-    <desc>Los videoclips de artistas pop que marcaron a toda una generación.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162733041_0_20260903T193608708Z_136_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png"/>
+  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="Vevo Latino">
+    <title>DSCVR New Music Latino</title>
+    <desc>Tu canal para descubrir nuevo talento.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732550_1_20260903T193608689Z_143_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.png"/>
   </programme>
   <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="Vevo Retro">
     <title>Made en España</title>
@@ -211531,10 +211526,10 @@
     <desc>Hits inolvidables de los 70's a los 2000.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162733123_2_20260903T193608974Z_86_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png"/>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Vevo Pop">
-    <title>Top Éxitos España</title>
-    <desc>¡Los mayores éxitos del momento! Canciones que lo rompen en la radio, en las discotecas y ahora, también, en el salón de tu casa.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732377_2_20260903T193610813Z_102_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png"/>
+  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="Vevo Retro">
+    <title>Divas de Entonces</title>
+    <desc>Conecta con tu diva interior junto a las icons de entonces.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162733126_2_20260903T193608729Z_33_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png"/>
   </programme>
   <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="Vevo Pop">
     <title>Éxitos de siempre</title>
@@ -211561,6 +211556,23 @@
     <desc>Un viaje en el tiempo a través de los grandes éxitos de tus artistas favoritos!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732476_0_20260903T193608606Z_138_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png"/>
   </programme>
+  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="Vevo Pop">
+    <title>Vevo en Vivo</title>
+    <desc>La mejor música pop en directo, aquí en Vevo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732384_2_20260903T193612817Z_52_imageprocessorclient-tvplus-linear-b5879c6c6-k4qt8.png"/>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Vevo Pop">
+    <title>Hot New Hits</title>
+    <live/>
+    <episode-num system="original-air-date">20261225180000 +0000</episode-num>
+    <desc>The latest and greatest.</desc>
+    <icon src="https://images.pluto.tv/series/6a3c000cc32467db07f9c003/tile_1785190346499.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>19700101</date>
+    <series-id system="pluto">6a3c000cc32467db07f9c003</series-id>
+    <category>Pop</category>
+    <category>Music</category>
+    <category>Series</category>
+  </programme>
   <programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="Vevo Pop">
     <title>Pop Replay</title>
     <live/>
@@ -211569,18 +211581,6 @@
     <icon src="https://images.pluto.tv/series/6a3df9d2a1c1cd6c59fea88f/tile_1785190351205.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     <date>19700101</date>
     <series-id system="pluto">6a3df9d2a1c1cd6c59fea88f</series-id>
-    <category>Pop</category>
-    <category>Music</category>
-    <category>Series</category>
-  </programme>
-  <programme start="20261226010000 +0000" stop="20261226030000 +0000" channel="Vevo Pop">
-    <title>Today's Hits</title>
-    <live/>
-    <episode-num system="original-air-date">20261226010000 +0000</episode-num>
-    <desc>All the biggest hits.</desc>
-    <icon src="https://images.pluto.tv/series/69f2fb3963d0b737c2b39e65/tile_1785190346144.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>19700101</date>
-    <series-id system="pluto">69f2fb3963d0b737c2b39e65</series-id>
     <category>Pop</category>
     <category>Music</category>
     <category>Series</category>
@@ -212149,14 +212149,6 @@
     <category>Music</category>
     <category>Series</category>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="Thats 80s">
-    <title>Ultimate 80s Classics!</title>
-    <desc>A playlist packed with 'remember when' moments! These are the biggest 80s hits we all know &amp; love!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255984226_0_20261005T095229195Z_69_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png"/>
-    <rating>
-      <value>8</value>
-    </rating>
-  </programme>
   <programme start="20261225190000 +0000" stop="20261225210000 +0000" channel="Thats 80s">
     <title>Non-Stop 80s Party!</title>
     <desc>You are invited to the biggest 80s party ever! Join us for high energy nostalgia bangers</desc>
@@ -212176,6 +212168,14 @@
   <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="Thats 80s">
     <title>80s Pop Gems!</title>
     <desc>The most perfect pop songs that played on everyones stereo in the 80s</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255984226_0_20261005T095229195Z_69_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png"/>
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226030000 +0000" channel="Thats 80s">
+    <title>Gold! Big 80s Hits!</title>
+    <desc>Every single track in this playlist is guarenteed to bring you a rush of pure solid gold nostalgia!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255984226_0_20261005T095229195Z_69_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png"/>
     <rating>
       <value>8</value>
@@ -285183,6 +285183,33 @@
       <value>13</value>
     </rating>
   </programme>
+  <programme start="20261226002739 +0000" stop="20261226004625 +0000" channel="¡Hola! Play">
+    <title>Royals</title>
+    <sub-title>S9:E12 Máxima de Holanda</sub-title>
+    <desc>S9:E12 Máxima de Holanda - Especial dedicado a la reina Máxima de Holanda, una de las royals más carismáticas de todo el mundo. Está casada con el rey Guillermo de los Países Bajos con el que tiene tres hijas.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_DEQY451056A_921963330_0_20250527T014116122Z_170_imageprocessorclient-tvplus-linear-6fb5b47f79-j48bz.jpeg"/>
+    <rating>
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20261226004625 +0000" stop="20261226010848 +0000" channel="¡Hola! Play">
+    <title>Royals</title>
+    <sub-title>Otras casas reales: Episodios 9-11</sub-title>
+    <desc>Royals - Otras casas reales: Vittoria de Saboya - Imán de Jordania - Abdul Mateen de Brunei</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_DEQY451056A_2468337162_0_20261220T081822291Z_27_imageprocessorclient-tvplus-linear-7955546f8d-89zqs.jpeg"/>
+    <rating>
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20261226010848 +0000" stop="20261226015612 +0000" channel="¡Hola! Play">
+    <title>Los reportajes de HOLA</title>
+    <sub-title>S1:E13 Roberto Leal</sub-title>
+    <desc>S1:E13 Roberto Leal - Roberto Leal nos presenta su debut literario El sótano, un thriller que nace a partir de unas cartas que el presentador de El Desafío recibe en su domicilio, aunque van dirigidas a alguien que no es él.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_DEQY451056A_2249365469_0_20261003T034526951Z_28_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
+    <rating>
+      <value>13</value>
+    </rating>
+  </programme>
   <programme start="20261224060000 +0000" stop="20261224063000 +0000" channel="¡Hola! TV">
     <title lang="es">Especiales realeza</title>
     <desc lang="es">Un espacio dedicado a indagar sobre las personalidades, edificios y sucesos que involucran a la realeza.</desc>
@@ -288270,30 +288297,6 @@
     <title>Episode 1</title>
     <desc>Learn to knit, step-by-step with The Knitting Circle experts on CraftsyTV.</desc>
   </programme>
-  <programme start="20261225180453 +0000" stop="20261225183029 +0000" channel="Ideas en 5 minutos Samsung TV">
-    <title>Regalos y tarjetas de última hora</title>
-    <desc>Regalos DIY fáciles, lindas tarjetas de último minuto y formas sencillas de envolver con estilo.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2444884678_0_20261211T124927396Z_49_imageprocessorclient-tvplus-linear-8768d9877-2hxnx.jpeg"/>
-    <rating>
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261225183029 +0000" stop="20261225185445 +0000" channel="Ideas en 5 minutos Samsung TV">
-    <title>Postres Navideños Y Rápidos E Ideas</title>
-    <desc>¡Los mejores y más útiles trucos de Navidad!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2216956806_1_20260922T000740596Z_22_imageprocessorclient-tvplus-linear-b5879c6c6-2h2xg.jpeg"/>
-    <rating>
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261225185445 +0000" stop="20261225191929 +0000" channel="Ideas en 5 minutos Samsung TV">
-    <title>Usa Estas Ideas Navideñas</title>
-    <desc>La Navidad llegó! Trucos simples y hermosos para un gran espíritu festivo!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2216953830_3_20260922T000740404Z_73_imageprocessorclient-tvplus-linear-b5879c6c6-dxx2l.jpeg"/>
-    <rating>
-      <value>10</value>
-    </rating>
-  </programme>
   <programme start="20261225191929 +0000" stop="20261225194754 +0000" channel="Ideas en 5 minutos Samsung TV">
     <title>Manualidades de mamá sin dinero</title>
     <desc>Parte 2 de mi Guía para mamás sin dinero: manualidades DIY con materiales baratos o gratis.</desc>
@@ -288394,6 +288397,22 @@
     <title>Crear joyas únicas</title>
     <desc>Prepárate para aprender a crear piezas de joyería únicas y tan especiales como tú en nuestro último vídeo.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_IMAGE_6_20250901T060509473Z_66_imageprocessorclient-tvplus-linear-5db7c6bc99-w59hm.jpeg"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261226002816 +0000" stop="20261226010126 +0000" channel="Ideas en 5 minutos Samsung TV">
+    <title>Da rienda suelta a tu creatividad:</title>
+    <desc>Si te gusta la barbacoa y buscas ideas nuevas más allá de las clásicas hamburguesas y perritos calientes.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_IMAGE_0_20250901T060507162Z_26_imageprocessorclient-tvplus-linear-5db7c6bc99-22gf2.jpeg"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261226010126 +0000" stop="20261226012349 +0000" channel="Ideas en 5 minutos Samsung TV">
+    <title>Ideas fáciles DIY para transformar</title>
+    <desc>Descubre ideas prácticas sobre ideas fáciles diy para transformar.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2217278973_4_20260922T012343617Z_136_imageprocessorclient-tvplus-linear-b5879c6c6-w7slv.jpeg"/>
     <rating>
       <value>10</value>
     </rating>
@@ -290589,14 +290608,6 @@
     <title>Gipsy Kings T0 E4 · Comieza la cuenta atrás</title>
     <desc>· La cuenta atrás para la boda del año ha comenzado aunque no lo sepan ni los propios protagonistas de la misma. Pero es que no hay nada como cruzarse con "Las Amiras.</desc>
 	</programme>
-  <programme start="20261225173500 +0000" stop="20261225183600 +0000" channel="Love the planet">
-    <title>Defensas Salvajes</title>
-    <desc>Todas estas criaturas utilizan veneno y ponzoña para atacar, defenderse y cazar, con resultados devastadores.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2415581657_2_20261130T114709967Z_1_imageprocessorclient-tvplus-linear-8768d9877-6tvzd.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261225183600 +0000" stop="20261225193700 +0000" channel="Love the planet">
     <title>Defensas Salvajes</title>
     <desc>Estas criaturas usan escupitajos y picaduras como armas para sobrevivir en la naturaleza.</desc>
@@ -290640,6 +290651,14 @@
   <programme start="20261225234000 +0000" stop="20261226004000 +0000" channel="Love the planet">
     <title>Defensas Salvajes</title>
     <desc>Todas estas criaturas utilizan veneno y ponzoña para atacar, defenderse y cazar, con resultados devastadores.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2415581657_2_20261130T114709967Z_1_imageprocessorclient-tvplus-linear-8768d9877-6tvzd.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261226004000 +0000" stop="20261226014100 +0000" channel="Love the planet">
+    <title>Defensas Salvajes</title>
+    <desc>Estas criaturas usan escupitajos y picaduras como armas para sobrevivir en la naturaleza.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2415581657_2_20261130T114709967Z_1_imageprocessorclient-tvplus-linear-8768d9877-6tvzd.jpeg"/>
     <rating>
       <value>12</value>
@@ -296928,22 +296947,6 @@
     <category>Documentary</category>
     <category>Series</category>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="Weather Spy">
-    <title>Sinister Storms | Forces of Nature</title>
-    <desc>Floods, flurries, funnels, and fires all prove to be mighty forces of nature.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_546196760_0_20240817T124339978Z_54_imageprocessorclient-tvplus-linear-64ff86dd75-xglr7.jpeg"/>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="Weather Spy">
-    <title>Sinister Storms | Sky's Wrath</title>
-    <desc>From storm clouds to northern lights, high winds to meteor showers, chaos reigns in the skies.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_546196760_0_20240817T124339978Z_54_imageprocessorclient-tvplus-linear-64ff86dd75-xglr7.jpeg"/>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="Weather Spy">
     <title>Sinister Storms | Nature's Fury</title>
     <desc>Lightning strikes, volcanic eruptions, cyclones, and dust storms unleash nature's raw power on Earth.</desc>
@@ -297027,6 +297030,22 @@
   <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="Weather Spy">
     <title>Sinister Storms | Ordinarily Extraor</title>
     <desc>Have a peek at these extraordinary natural feats captured on camera.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_546196760_0_20240817T124339978Z_54_imageprocessorclient-tvplus-linear-64ff86dd75-xglr7.jpeg"/>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="Weather Spy">
+    <title>Sinister Storms | The Dark Side</title>
+    <desc>Prepare to witness the side of nature that makes you want to work from home forever.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_546196760_0_20240817T124339978Z_54_imageprocessorclient-tvplus-linear-64ff86dd75-xglr7.jpeg"/>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="Weather Spy">
+    <title>Sinister Storms | Out of Control</title>
+    <desc>Take a look at instances of nature that prove that we have no control over it.</desc>
     <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_546196760_0_20240817T124339978Z_54_imageprocessorclient-tvplus-linear-64ff86dd75-xglr7.jpeg"/>
     <rating>
       <value>TV-PG</value>
@@ -310145,15 +310164,6 @@
     <category>Series</category>
     <category>Game show</category>
   </programme>
-  <programme start="20261225181657 +0000" stop="20261225191638 +0000" channel="LOL España">
-    <title>Vaya Semanita</title>
-    <sub-title>Episodio 8</sub-title>
-    <desc>Programa de humor que incluye sketches relacionados con temas de actualidad con la intención de reírse de lo cotidiano y reflejar con humor todo lo que ocurre a nuestro alrededor.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_GBPBB1501FZ_2460460394_0_20261217T082404538Z_18_imageprocessorclient-tvplus-linear-7955546f8d-bpb97.jpeg"/>
-    <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
   <programme start="20261225191638 +0000" stop="20261225201524 +0000" channel="LOL España">
     <title>Vaya Semanita</title>
     <sub-title>Episodio 9</sub-title>
@@ -310213,6 +310223,15 @@
     <sub-title>Dolor de Vientre</sub-title>
     <desc>Carla y Silvia tienen diarreas por culpa de algo en mal estado que comieron.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_GBPBB1501FZ_1888655482_14_20260529T055459111Z_106_imageprocessorclient-tvplus-linear-66fc4d58c8-8v7hn.jpeg"/>
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261226005040 +0000" stop="20261226012614 +0000" channel="LOL España">
+    <title>Jet Lag</title>
+    <sub-title>En Destrucción</sub-title>
+    <desc>Mariona, aprovechando que Esther y Andreu se han comprado una cámara de vídeo, decide grabar un cortometraje rompedor con el que quiere pasar a la posteridad.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_GBPBB1501FZ_1888651764_1_20260529T055457836Z_102_imageprocessorclient-tvplus-linear-66fc4d58c8-2pcxv.jpeg"/>
     <rating>
       <value>NA</value>
     </rating>
@@ -310360,24 +310379,6 @@
     <category>Series</category>
     <category>Comedy</category>
   </programme>
-  <programme start="20261225180017 +0000" stop="20261225183017 +0000" channel="The Pet Collective">
-    <title>The Pet Collective</title>
-    <sub-title>Spotlight: Christmas Edition</sub-title>
-    <desc>A spotlight on fun festive paws, holiday cheer and Christmas cuteness!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_2404231712_0_20261125T225923967Z_88_imageprocessorclient-tvplus-linear-b5879c6c6-v2dgk.png"/>
-    <rating>
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261225183017 +0000" stop="20261225190017 +0000" channel="The Pet Collective">
-    <title>The Pet Collective</title>
-    <sub-title>S1 E01</sub-title>
-    <desc>This is the Christmas gift you've been waiting for.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_486535590_0_20231128T163750505Z_29.jpeg"/>
-    <rating>
-      <value>10</value>
-    </rating>
-  </programme>
   <programme start="20261225190017 +0000" stop="20261225193018 +0000" channel="The Pet Collective">
     <title>Paws VS. Claws</title>
     <sub-title>S3 E11</sub-title>
@@ -310474,22 +310475,22 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261225175452 +0000" stop="20261225182706 +0000" channel="Just For Laughs">
-    <title>Just for Laughs Gags</title>
-    <sub-title>S8 E11</sub-title>
-    <desc>Young superheroes leap into action, a taxi loses half its car, and a gelato machine refuses to stop serving dessert.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_2191116341_0_20260913T223240871Z_91_imageprocessorclient-tvplus-linear-b5879c6c6-2h2xg.png"/>
+  <programme start="20261226003005 +0000" stop="20261226010007 +0000" channel="The Pet Collective">
+    <title>Puppy Love</title>
+    <sub-title>S1 E10</sub-title>
+    <desc>The cutest puppies. Nonstop.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_2469996901_0_20261221T000704601Z_62_imageprocessorclient-tvplus-linear-7955546f8d-chxtl.png"/>
     <rating>
-      <value>13</value>
+      <value>10</value>
     </rating>
   </programme>
-  <programme start="20261225182706 +0000" stop="20261225185721 +0000" channel="Just For Laughs">
-    <title>Just for Laughs Gags</title>
-    <sub-title>S9 E15</sub-title>
-    <desc>Get ready for some laughs! This episode of GAGS brings you pranks involving a talented child artist, a police dog, an accomplice in a bubble bath, and many other hilarious pranks!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_1394790496_0_20251130T221605287Z_46_imageprocessorclient-tvplus-linear-85d7d49859-drfrv.png"/>
+  <programme start="20261226010007 +0000" stop="20261226013009 +0000" channel="The Pet Collective">
+    <title>Puppy Love</title>
+    <sub-title>S1 E11</sub-title>
+    <desc>The cutest puppies. Nonstop.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_2470032516_0_20261221T000704601Z_96_imageprocessorclient-tvplus-linear-7955546f8d-chxtl.png"/>
     <rating>
-      <value>13</value>
+      <value>10</value>
     </rating>
   </programme>
   <programme start="20261225185721 +0000" stop="20261225192935 +0000" channel="Just For Laughs">
@@ -310587,6 +310588,24 @@
     <sub-title>S1 E03</sub-title>
     <desc>Magic and mayhem collide with a questionable trick, a chef who takes hunting a little too far, and a bride who couldn't be happier.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_2196732889_0_20260915T222823690Z_147_imageprocessorclient-tvplus-linear-b5879c6c6-w7slv.png"/>
+    <rating>
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20261226002947 +0000" stop="20261226010200 +0000" channel="Just For Laughs">
+    <title>Just for Laughs Gags</title>
+    <sub-title>S6 E02</sub-title>
+    <desc>A parking cop writes the wrong ticket, a tablecloth trick ends in disaster, and a treadmill sends an elderly runner into overdrive.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_2199653175_0_20260916T221110722Z_24_imageprocessorclient-tvplus-linear-b5879c6c6-pm2wd.png"/>
+    <rating>
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20261226010200 +0000" stop="20261226013137 +0000" channel="Just For Laughs">
+    <title>Just for Laughs Gags</title>
+    <sub-title>S0 E04</sub-title>
+    <desc>Side effects of this episode may include uncontrollable laughter! Cops sit passersby on a whoopee cushion, a lady plays bumper cars while street parking, a preacher steals groceries and a reporter interviews people with a cucumber!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_1804094161_0_20260425T234950761Z_1_imageprocessorclient-tvplus-linear-74d4c47476-6jqtv.jpeg"/>
     <rating>
       <value>13</value>
     </rating>
@@ -311801,24 +311820,6 @@
     <category>Comedy</category>
     <category>Series</category>
   </programme>
-  <programme start="20261225180002 +0000" stop="20261225183002 +0000" channel="People Are Awesome">
-    <title>Exhibition Awesome</title>
-    <sub-title>S3 E13</sub-title>
-    <desc>These inspirational movers and groovers are going with the flow.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_487426990_0_20240103T164004217Z_160.jpeg"/>
-    <rating>
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261225183002 +0000" stop="20261225190003 +0000" channel="People Are Awesome">
-    <title>Exhibition Awesome</title>
-    <sub-title>S4 E01</sub-title>
-    <desc>Athletes of all kinds reach for new heights.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_485726237_0_20231102T163023783Z_38.jpeg"/>
-    <rating>
-      <value>10</value>
-    </rating>
-  </programme>
   <programme start="20261225190003 +0000" stop="20261225193003 +0000" channel="People Are Awesome">
     <title>Fly Guys</title>
     <sub-title>S1 E01</sub-title>
@@ -311914,6 +311915,24 @@
     <sub-title>S4 E12</sub-title>
     <desc>These passionate artisans know that to become extraordinary, you have to do a little extra.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_486014226_0_20231112T162606919Z_129.jpeg"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261226003008 +0000" stop="20261226010008 +0000" channel="People Are Awesome">
+    <title>People Are Awesome</title>
+    <sub-title>S4 E13</sub-title>
+    <desc>Hurdles are meant to be jumped over and these athletes aren't afraid to jump.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_486079123_0_20231113T163112931Z_36.jpeg"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261226010008 +0000" stop="20261226013008 +0000" channel="People Are Awesome">
+    <title>Exhibition Awesome</title>
+    <sub-title>S3 E11</sub-title>
+    <desc>Nothing stands in the way of these parkour professionals.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_487426988_0_20240103T164004216Z_161.jpeg"/>
     <rating>
       <value>10</value>
     </rating>
@@ -313889,16 +313908,6 @@
 · En 'El Escaparate' descubrimos de cerca los comercios de intramuros y extramuros, su historia y todo lo que aportan a la vida cotidiana como locales de proximidad.
 · País: España</desc>
 	</programme>
-  <programme start="20261225175700 +0000" stop="20261225182700 +0000" channel="Trailers">
-    <title>Close Up</title>
-    <desc>La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1263303072_0_20251017T141136989Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-9tsm4.jpeg"/>
-  </programme>
-  <programme start="20261225182700 +0000" stop="20261225185700 +0000" channel="Trailers">
-    <title>Close Up</title>
-    <desc>La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1263303072_0_20251017T141136989Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-9tsm4.jpeg"/>
-  </programme>
   <programme start="20261225185700 +0000" stop="20261225192700 +0000" channel="Trailers">
     <title>Close Up</title>
     <desc>La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
@@ -313945,6 +313954,16 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1263303072_0_20251017T141136989Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-9tsm4.jpeg"/>
   </programme>
   <programme start="20261226001300 +0000" stop="20261226004300 +0000" channel="Trailers">
+    <title>Close Up</title>
+    <desc>La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1263303072_0_20251017T141136989Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-9tsm4.jpeg"/>
+  </programme>
+  <programme start="20261226004300 +0000" stop="20261226011300 +0000" channel="Trailers">
+    <title>Close Up</title>
+    <desc>La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1263303072_0_20251017T141136989Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-9tsm4.jpeg"/>
+  </programme>
+  <programme start="20261226011300 +0000" stop="20261226014400 +0000" channel="Trailers">
     <title>Close Up</title>
     <desc>La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1263303072_0_20251017T141136989Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-9tsm4.jpeg"/>
@@ -315355,14 +315374,6 @@
 · Producción: Luis Méndez.
 · Productora: Lotus Films Internacional, Primex Italiana.</desc>
 	</programme>
-  <programme start="20261225165056 +0000" stop="20261225182605 +0000" channel="Planeta de Cine">
-    <title>Atrapados</title>
-    <desc>Mary es una psicóloga infantil que vive en una aislada casa del bosque con su hijastro Stephen, un adolescente en estado vegetativo desde el accidente de coche en el que murió su padre. Mary ha decidido trasladarle a un centro especializado en el cuidado de pacientes como él, pero antes debe prepararse para pasar una gran tormenta que se acerca.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1829918731_33_20260506T114732642Z_127_imageprocessorclient-tvplus-linear-74d4c47476-bbmsk.jpeg"/>
-    <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
   <programme start="20261225182605 +0000" stop="20261225200221 +0000" channel="Planeta de Cine">
     <title>El cadillac de Dolan</title>
     <desc>Un profesor de ciencia de una escuela de Las Vegas (Wes Bentley) intentará vengarse de los asesinos de su mujer (Emmanuelle Vaugier), una banda mafiosa liderada por el temible Jimmy Dolan (Christian Slater). Adaptación de la historia corta de Stephen King.</desc>
@@ -315391,6 +315402,14 @@
     <title>Red Dog</title>
     <desc>Adaptación de la novela Louis De Bernieres basada en un hecho real, narra como un perro kelpie australiano se une a una comunidad minera durante los años setenta.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2399076523_0_20261124T011847126Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-djnqj.jpeg"/>
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261226010354 +0000" stop="20261226022806 +0000" channel="Planeta de Cine">
+    <title>Momo: Una aventura contrarreloj</title>
+    <desc>Momo es una niña tímida y cariñosa que ha encontrado nuevos amigos y una casa en medio de las ruinas de un antiguo anfiteatro. Pero un día, repentinamente, los Hombres Grises irrumpen en la ciudad, con el objetivo de robar el tiempo a la gente. Momo desearía impedírselo, pero no sabe como… Casiopea, una pequeña tortuga mágica, la lleva a conocer al Maestro Hora, el Administrador del tiempo. Él es la única persona que puede ayudarla. Cuando regresa para luchar contra los Hombres Grises, se da cuenta de que ya no hay nadie con quien hablar o jugar y teme haber perdido para siempre a sus amigos. El mundo ha cambiado y todos han sido englobados en una nueva y rígida estructura social… A pesar de su repentina soledad, está decidida a intentar lo imposible para salvar a sus amigos y a la ciudad entera.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1829920737_22_20260506T114736307Z_60_imageprocessorclient-tvplus-linear-74d4c47476-n55xb.jpeg"/>
     <rating>
       <value>NA</value>
     </rating>
@@ -335172,12 +335191,12 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225172058 +0000" stop="20261225190129 +0000" channel="Grjngo">
-    <title>La senda de la traición</title>
-    <desc>Tras la Guerra Civil, el forajido Rollins y su banda provocan tensiones entre colonos e indígenas. Winnetou y Old Shatterhand intentan mantener la paz, pero Winnetou es acusado de asesinar al hijo del jefe Búfalo Blanco, con pruebas falsas. Old Shatterhand debe descubrir la verdad y salvar a su amigo.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_2030913311_0_20260719T221306029Z_1_imageprocessorclient-tvplus-linear-66fc4d58c8-78fkg.jpeg"/>
+  <programme start="20261226005244 +0000" stop="20261226024843 +0000" channel="Bjgtjme">
+    <title>Con el mal adentro</title>
+    <desc>Dennis, un hombre con discapacidad mental, comienza a tener pesadillas tras la llegada de un espejo antiguo. Su reflejo lo obliga a matar, convirtiéndolo en un asesino en serie. Mientras tanto, Lydia, la novia de su hermano, se muda con ellos sin ver el peligro.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_1723709225_0_20260324T215337420Z_1_imageprocessorclient-tvplus-linear-74d4c47476-j6nv5.jpeg"/>
     <rating>
-      <value>16</value>
+      <value>15</value>
     </rating>
   </programme>
   <programme start="20261225190129 +0000" stop="20261225212022 +0000" channel="Grjngo">
@@ -335200,6 +335219,14 @@
     <title>Las águilas negras de Santa Fe</title>
     <desc>Cuando los comanches se ponen en pie de guerra, los colonos se refugian en la Roca del Águila comandada por el Capitán Jackson.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_510046331_0_20241031T212421138Z_134_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.jpeg"/>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261226005419 +0000" stop="20261226023314 +0000" channel="Grjngo">
+    <title>Venganza sangrienta</title>
+    <desc>Los padres de Tom son asesinados por forajidos mexicanos después de que su líder (Van Cleef) violara a su madre mientras miraba.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_509826489_6_20241029T235927714Z_142_imageprocessorclient-tvplus-linear-7cd5d896cc-z2zhv.jpeg"/>
     <rating>
       <value>16</value>
     </rating>
@@ -352168,22 +352195,6 @@ El resultado del partido contra el Ryonan</sub-title>
     <category>Series</category>
     <category>Children</category>
   </programme>
-  <programme start="20261225175439 +0000" stop="20261225182141 +0000" channel="La Abeja Maya">
-    <title>La abeja Maya</title>
-    <desc>La historia se centra en las aventuras de Maya, una joven abeja inquieta, aventurera y preguntona, así como de la forma que tiene de desenvolverse en un entorno plagado de todo tipo de insectos y demás bichitos. Maya es enviada por la abeja reina a buscar polen para su colmena. En esa tarea Maya, junto a su inseparable amigo Willi el zángano, descubre un mundo nuevo a su alrededor y entabla amistad con numerosas criaturas del bosque como el saltamontes Flip, la araña Tecla, la mosca Puck, el escarabajo Kurt o el ratón Alejandro. Es obvio, además, que no sólo se trata de una magnífica serie para los niños, sino que también tiene unos valores extraordinarios de libertad, fraternidad, paz y amistad que pueden y deben ser atendidos por muchos adultos.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1829922721_24_20260506T114740499Z_91_imageprocessorclient-tvplus-linear-74d4c47476-9tgkn.jpeg"/>
-    <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
-  <programme start="20261225182141 +0000" stop="20261225191913 +0000" channel="La Abeja Maya">
-    <title>Maya 3D E89-92</title>
-    <desc>El tesoro para las hormigas | Una madre muy peculiar | Una sombra de duda | El comilón de miel</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1830034998_24_20260506T114741497Z_39_imageprocessorclient-tvplus-linear-74d4c47476-9tgkn.jpeg"/>
-    <rating>
-      <value>NA</value>
-    </rating>
-  </programme>
   <programme start="20261225191913 +0000" stop="20261225194624 +0000" channel="La Abeja Maya">
     <title>La abeja Maya</title>
     <desc>La historia se centra en las aventuras de Maya, una joven abeja inquieta, aventurera y preguntona, así como de la forma que tiene de desenvolverse en un entorno plagado de todo tipo de insectos y demás bichitos. Maya es enviada por la abeja reina a buscar polen para su colmena. En esa tarea Maya, junto a su inseparable amigo Willi el zángano, descubre un mundo nuevo a su alrededor y entabla amistad con numerosas criaturas del bosque como el saltamontes Flip, la araña Tecla, la mosca Puck, el escarabajo Kurt o el ratón Alejandro. Es obvio, además, que no sólo se trata de una magnífica serie para los niños, sino que también tiene unos valores extraordinarios de libertad, fraternidad, paz y amistad que pueden y deben ser atendidos por muchos adultos.</desc>
@@ -352252,6 +352263,14 @@ El resultado del partido contra el Ryonan</sub-title>
     <title>Maya 3D E101-104</title>
     <desc>Huelga en la colmena | Buenacera sin armonía | Los cuatro fantásticos | Bola enorme</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1829914501_27_20260506T114727926Z_119_imageprocessorclient-tvplus-linear-74d4c47476-4vvfw.jpeg"/>
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261226005442 +0000" stop="20261226012145 +0000" channel="La Abeja Maya">
+    <title>La abeja Maya</title>
+    <desc>La historia se centra en las aventuras de Maya, una joven abeja inquieta, aventurera y preguntona, así como de la forma que tiene de desenvolverse en un entorno plagado de todo tipo de insectos y demás bichitos. Maya es enviada por la abeja reina a buscar polen para su colmena. En esa tarea Maya, junto a su inseparable amigo Willi el zángano, descubre un mundo nuevo a su alrededor y entabla amistad con numerosas criaturas del bosque como el saltamontes Flip, la araña Tecla, la mosca Puck, el escarabajo Kurt o el ratón Alejandro. Es obvio, además, que no sólo se trata de una magnífica serie para los niños, sino que también tiene unos valores extraordinarios de libertad, fraternidad, paz y amistad que pueden y deben ser atendidos por muchos adultos.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1829974441_17_20260506T114727410Z_125_imageprocessorclient-tvplus-linear-74d4c47476-dxq8g.jpeg"/>
     <rating>
       <value>NA</value>
     </rating>
@@ -355158,16 +355177,6 @@ El resultado del partido contra el Ryonan</sub-title>
     <category>Food &amp; Cooking</category>
     <category>Series</category>
   </programme>
-  <programme start="20261225180529 +0000" stop="20261225183329 +0000" channel="ESAJ3800007PC">
-    <title>La pera limonera</title>
-    <desc>Programa de cocina presentado por Daniel Yranzo.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352135A_2470310323_0_20261221T024709965Z_1_imageprocessorclient-tvplus-linear-7955546f8d-8j85w.jpeg"/>
-  </programme>
-  <programme start="20261225183329 +0000" stop="20261225190529 +0000" channel="ESAJ3800007PC">
-    <title>La pera limonera</title>
-    <desc>Programa de cocina presentado por Daniel Yranzo.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352135A_2470299504_0_20261221T024709965Z_39_imageprocessorclient-tvplus-linear-7955546f8d-8j85w.jpeg"/>
-  </programme>
   <programme start="20261225190529 +0000" stop="20261225193829 +0000" channel="ESAJ3800007PC">
     <title>La pera limonera</title>
     <desc>Programa de cocina presentado por Daniel Yranzo.</desc>
@@ -355217,6 +355226,16 @@ El resultado del partido contra el Ryonan</sub-title>
     <title>La pera limonera</title>
     <desc>Programa de cocina presentado por Daniel Yranzo.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352135A_2470982697_1_20261221T082016878Z_22_imageprocessorclient-tvplus-linear-7955546f8d-tbtpp.jpeg"/>
+  </programme>
+  <programme start="20261226003529 +0000" stop="20261226010829 +0000" channel="ESAJ3800007PC">
+    <title>La pera limonera</title>
+    <desc>Programa de cocina presentado por Daniel Yranzo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352135A_2470992345_0_20261221T082016735Z_69_imageprocessorclient-tvplus-linear-7955546f8d-dc5kz.jpeg"/>
+  </programme>
+  <programme start="20261226010829 +0000" stop="20261226014029 +0000" channel="ESAJ3800007PC">
+    <title>La pera limonera</title>
+    <desc>Programa de cocina presentado por Daniel Yranzo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352135A_2470992355_1_20261221T082016878Z_46_imageprocessorclient-tvplus-linear-7955546f8d-tbtpp.jpeg"/>
   </programme>
   <programme start="20261225000000 +0000" stop="20261225030000 +0000" channel="Tastemade en Español">
     <title>To Be Announced</title>
@@ -365484,11 +365503,6 @@ El resultado del partido contra el Ryonan</sub-title>
     <category>Adventure</category>
     <category>Series</category>
   </programme>
-  <programme start="20261225174500 +0000" stop="20261225190000 +0000" channel="Águila Roja (Samsung TV)">
-    <title>Águila Roja</title>
-    <desc>La Marquesa y el Comisario están desesperados. Nuño ha sido acusado de violar a la joven Beatriz</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1227483513_0_20250930T203220176Z_50_imageprocessorclient-tvplus-linear-5db7c6bc99-4h9xv.jpeg"/>
-  </programme>
   <programme start="20261225190000 +0000" stop="20261225203000 +0000" channel="Águila Roja (Samsung TV)">
     <title>Águila Roja</title>
     <desc>La última expedición por las Amazonas trae al palacio una nueva pista sobre la ciudad mítica de "el dorado"</desc>
@@ -365508,6 +365522,11 @@ El resultado del partido contra el Ryonan</sub-title>
     <title>Águila Roja</title>
     <desc>La Marquesa y el Comisario están desesperados. Nuño ha sido acusado de violar a la joven Beatriz</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1227483513_0_20250930T203220176Z_50_imageprocessorclient-tvplus-linear-5db7c6bc99-4h9xv.jpeg"/>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226023000 +0000" channel="Águila Roja (Samsung TV)">
+    <title>Águila Roja</title>
+    <desc>Gonzalo, un simple maestro de escuela, celebra la navidad junto a su mujer Cristina y su hijo Alonso.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_665615631_0_20250224T084510313Z_37_imageprocessorclient-tvplus-linear-6fb5b47f79-zjknk.jpeg"/>
   </programme>
 	<programme start="20261225005200 +0000" stop="20261225022900 +0000" channel="RTVE_SomosCine.TV">
 		<title>Somos cine - Últimas voluntades</title>
@@ -365749,11 +365768,6 @@ El resultado del partido contra el Ryonan</sub-title>
 		<icon src="https://img2.rtve.es/v/17349180/vertical/?h=400" />
 		<category>FILM</category>
 	</programme>
-  <programme start="20261225165442 +0000" stop="20261225184622 +0000" channel="RTVE Somos Cine (Samsung TV)">
-    <title>Todas las lunas</title>
-    <desc>Durante los estertores de la última guerra carlista, una niña es rescatada de un orfanato por una misteriosa mujer que habita en el bosque profundo.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2478974653_1_20261224T081353262Z_25_imageprocessorclient-tvplus-linear-7955546f8d-67jpn.jpeg"/>
-  </programme>
   <programme start="20261225184622 +0000" stop="20261225203355 +0000" channel="RTVE Somos Cine (Samsung TV)">
     <title>Verano en diciembre</title>
     <desc>Se adentra en el hogar de Teresa, lugar que es el punto neurálgico donde confluyen sus hijas y su suegra, una nonagenaria con demencia senil que vive bajo su cuidado</desc>
@@ -365768,6 +365782,11 @@ El resultado del partido contra el Ryonan</sub-title>
     <title>El amor de Andrea</title>
     <desc>Andrea, una joven de 15 años, quiere recuperar el amor de su padre, que desapareció de sus vidas cuando se divorció de su madre.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2479009762_1_20261224T081353262Z_78_imageprocessorclient-tvplus-linear-7955546f8d-67jpn.jpeg"/>
+  </programme>
+  <programme start="20261226004314 +0000" stop="20261226023048 +0000" channel="RTVE Somos Cine (Samsung TV)">
+    <title>Verano en diciembre</title>
+    <desc>Se adentra en el hogar de Teresa, lugar que es el punto neurálgico donde confluyen sus hijas y su suegra, una nonagenaria con demencia senil que vive bajo su cuidado</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2478841712_2_20261224T081353443Z_1_imageprocessorclient-tvplus-linear-7955546f8d-qnwfg.jpeg"/>
   </programme>
 	<programme start="20261224230000 +0000" stop="20261224230000 +0000" channel="RTVE_Cuentame.TV">
 		<title>Cuéntame cómo pasó - T4 - Episodio 3: Made in USA</title>
@@ -366123,24 +366142,6 @@ El resultado del partido contra el Ryonan</sub-title>
 		<icon src="https://img2.rtve.es/v/879990/vertical/?h=400" />
 		<category>SERIES</category>
 	</programme>
-  <programme start="20261225175654 +0000" stop="20261225182731 +0000" channel="RTVE Cuéntame cómo pasó (Samsung TV)">
-    <title>Cuéntame cómo pasó</title>
-    <sub-title>S08 E21</sub-title>
-    <desc>El último capítulo de la temporada de Cuéntame cómo pasó tendrá sorpresas para todos y no dejará indiferente a nadie. Entre los problemas políticos y sociales que vivía la España de 1975, cargada de huelgas, paros y detenciones, los Alcántara intentan salir adelante, cada uno a su manera, pero de la mejor forma posible...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2459625307_0_20261217T034857229Z_55_imageprocessorclient-tvplus-linear-7955546f8d-pmcln.jpeg"/>
-    <rating>
-      <value>15</value>
-    </rating>
-  </programme>
-  <programme start="20261225182731 +0000" stop="20261225185800 +0000" channel="RTVE Cuéntame cómo pasó (Samsung TV)">
-    <title>Cuéntame cómo pasó</title>
-    <sub-title>S08 E21</sub-title>
-    <desc>El último capítulo de la temporada de Cuéntame cómo pasó tendrá sorpresas para todos y no dejará indiferente a nadie. Entre los problemas políticos y sociales que vivía la España de 1975, cargada de huelgas, paros y detenciones, los Alcántara intentan salir adelante, cada uno a su manera, pero de la mejor forma posible...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2459625307_0_20261217T034857229Z_55_imageprocessorclient-tvplus-linear-7955546f8d-pmcln.jpeg"/>
-    <rating>
-      <value>15</value>
-    </rating>
-  </programme>
   <programme start="20261225185800 +0000" stop="20261225192959 +0000" channel="RTVE Cuéntame cómo pasó (Samsung TV)">
     <title>Cuéntame cómo pasó</title>
     <sub-title>S08 E21</sub-title>
@@ -366245,6 +366246,24 @@ El resultado del partido contra el Ryonan</sub-title>
     <sub-title>S09 E04</sub-title>
     <desc>Mientras el crimen de los Galindos conmociona a media España, los Alcántara pasan el verano de 1975 en Sagrillas intentando disfrutar de su temporada habitual en el pueblo. Como otros años, Antonio se ha quedado en Madrid trabajando en la imprenta y, en esta ocasión, aprovecha para ir con don pablo a la presentación de una nueva empresa. En Sagrillas, la tranquilidad se rompe con la noticia de una muerte que dejara a todos destrozados.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2462646314_0_20261218T043053538Z_25_imageprocessorclient-tvplus-linear-7955546f8d-5vzm9.jpeg"/>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20261226002710 +0000" stop="20261226005241 +0000" channel="RTVE Cuéntame cómo pasó (Samsung TV)">
+    <title>Cuéntame cómo pasó</title>
+    <sub-title>S09 E04</sub-title>
+    <desc>Mientras el crimen de los Galindos conmociona a media España, los Alcántara pasan el verano de 1975 en Sagrillas intentando disfrutar de su temporada habitual en el pueblo. Como otros años, Antonio se ha quedado en Madrid trabajando en la imprenta y, en esta ocasión, aprovecha para ir con don pablo a la presentación de una nueva empresa. En Sagrillas, la tranquilidad se rompe con la noticia de una muerte que dejara a todos destrozados.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2462646314_0_20261218T043053538Z_25_imageprocessorclient-tvplus-linear-7955546f8d-5vzm9.jpeg"/>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20261226005241 +0000" stop="20261226012102 +0000" channel="RTVE Cuéntame cómo pasó (Samsung TV)">
+    <title>Cuéntame cómo pasó</title>
+    <sub-title>S09 E05</sub-title>
+    <desc>Septiembre de 1975 fue un mes de novedades, de cucharas rotas y de relojes que funcionaban gracias a la magia de Uri Geller, de soldados recién llegados del Sahara y, como suele suceder, del final de las vacaciones. Los Alcántara han vuelto a san Genaro recuperando los proyectos que habían dejado atrás. El final de las obras de la nueva peluquería de mercedes o la fundación de la revista criterio de Antonio, empezaran a formar parte de su día a día, mientras observan atónitos como Desi y Clara han decidido experimentar nuevas sensaciones a través de unas interesantes películas danesas.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2465182191_1_20261219T041025368Z_46_imageprocessorclient-tvplus-linear-7955546f8d-72m9n.jpeg"/>
     <rating>
       <value>15</value>
     </rating>
@@ -366705,10 +366724,10 @@ El resultado del partido contra el Ryonan</sub-title>
     <desc>Abel certifica la muerte de don Fernando de Luján y La Promesa vuelve a vestirse de luto. Martina está destrozada, se culpa de la muerte de su padre.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2465637533_0_20261219T093941071Z_118_imageprocessorclient-tvplus-linear-7955546f8d-rd6h8.jpeg"/>
   </programme>
-  <programme start="20261225171416 +0000" stop="20261225182201 +0000" channel="RTVE La Moderna (Samsung TV)">
-    <title>Episodio 87</title>
-    <desc>Doña Carla continua con su estrategia de conseguir sacarle información a Aguirre acerca de lo que sabe sobre Jacobo. Teresa malmete contra Matilde.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2465280892_0_20261219T073130184Z_15_imageprocessorclient-tvplus-linear-7955546f8d-xh8fd.jpeg"/>
+  <programme start="20261226010208 +0000" stop="20261226021110 +0000" channel="RTVE La Promesa (Samsung TV)">
+    <title>Episodio 198</title>
+    <desc>El velatorio y exequias de Don Fernando se realizan en la más absoluta intimidad. Margarita hace responsable a los marqueses de la muerte de su marido</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2465594449_0_20261219T093941070Z_1_imageprocessorclient-tvplus-linear-7955546f8d-rd6h8.jpeg"/>
   </programme>
   <programme start="20261225182201 +0000" stop="20261225192919 +0000" channel="RTVE La Moderna (Samsung TV)">
     <title>Episodio 88</title>
@@ -366739,6 +366758,11 @@ El resultado del partido contra el Ryonan</sub-title>
     <title>Episodio 88</title>
     <desc>Pese a las constantes trabas por el camino, doña Carla sigue adelante con su relación de cercanía con Jacobo llevándole a una Convención de Hostelería</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2465249212_0_20261219T073130465Z_21_imageprocessorclient-tvplus-linear-7955546f8d-xh8fd.jpeg"/>
+  </programme>
+  <programme start="20261226010308 +0000" stop="20261226020741 +0000" channel="RTVE La Moderna (Samsung TV)">
+    <title>Episodio 89</title>
+    <desc>Doña Carla se entera de la identidad real de Jacobo. Por ello, y queriéndole sacar ventaja a Aguirre, le hace firmar unos papeles sin que él lo sepa.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2465259964_0_20261219T073132169Z_22_imageprocessorclient-tvplus-linear-7955546f8d-xh8fd.jpeg"/>
   </programme>
 	<programme start="20261224230200 +0000" stop="20261224232900 +0000" channel="RTVE_Cocina.TV">
 		<title>Esta Navidad date un homenaje por menos de 16 euros con Playchez</title>
@@ -367934,17 +367958,17 @@ El resultado del partido contra el Ryonan</sub-title>
 · Hoy, COMO SAPIENS se dedica a varios productos íntimamente ligados a la tierra en la que nacieron; desde los melocotones de Calanda al queso Idiazábal y los jamones de Trevélez. Además, contaremos con Ken Appledorn, Celia Villalobos, Elena Furiase, David Bustamante y el cocinero Iñigo Urretxu.
 · Dirección: Yusan Acha Frías.</desc>
 	</programme>
-  <programme start="20261225160000 +0000" stop="20261225190000 +0000" channel="RTVE Cocina (Samsung TV)">
-    <title>To Be Announced</title>
-    <desc>Program information is not yet available</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_784724729_1_20250408T173952816Z_142_imageprocessorclient-tvplus-linear-6fb5b47f79-84mv4.jpeg"/>
-  </programme>
   <programme start="20261225190000 +0000" stop="20261225220000 +0000" channel="RTVE Cocina (Samsung TV)">
     <title>To Be Announced</title>
     <desc>Program information is not yet available</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_784724729_1_20250408T173952816Z_142_imageprocessorclient-tvplus-linear-6fb5b47f79-84mv4.jpeg"/>
   </programme>
   <programme start="20261225220000 +0000" stop="20261226010000 +0000" channel="RTVE Cocina (Samsung TV)">
+    <title>To Be Announced</title>
+    <desc>Program information is not yet available</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_784724729_1_20250408T173952816Z_142_imageprocessorclient-tvplus-linear-6fb5b47f79-84mv4.jpeg"/>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226040000 +0000" channel="RTVE Cocina (Samsung TV)">
     <title>To Be Announced</title>
     <desc>Program information is not yet available</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_784724729_1_20250408T173952816Z_142_imageprocessorclient-tvplus-linear-6fb5b47f79-84mv4.jpeg"/>
@@ -475623,14 +475647,6 @@ También abrimos las puertas del Aula de Flamenco. Tenemos cerca de 60 clases y 
     <category>Classic Sci-Fi &amp; Fantasy</category>
     <category>Series</category>
   </programme>
-  <programme start="20261225173857 +0000" stop="20261225191350 +0000" channel="ES260001081">
-    <title>Paraíso navideño (2018)</title>
-    <desc>La Navidad no es un buena época para Heidi Neill, una artista con problemas.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_DEQY451056A_1287723336_0_20251029T034039286Z_65_imageprocessorclient-tvplus-linear-5db7c6bc99-trv6z.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261225191350 +0000" stop="20261225205216 +0000" channel="ES260001081">
     <title>Una Boda en Navidad</title>
     <desc>Haley Foster escapó de su pequeño pueblo de la infancia en Pineridge y construyó una gran vida en la ciudad de Los Ángeles como una de las mejores organizadoras de bodas en una empresa de élite dirigida por la Sra. Reynolds.</desc>
@@ -475655,12 +475671,12 @@ También abrimos las puertas del Aula de Flamenco. Tenemos cerca de 60 clases y 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225173012 +0000" stop="20261225190950 +0000" channel="GB2600017PX">
-    <title>Her Magical Christmas</title>
-    <desc>Marie Kendrick used to be the ‘Christmas Queen' until she had her heart broken by her first love at Christmas.To help, her family decide to give her a box of Christmas ornaments to lift her spirits. Like magic, great things start to happen… a promotion, a hot date!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_DEQY451056A_512081781_0_20241120T033329570Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-f6knd.jpeg"/>
+  <programme start="20261226002042 +0000" stop="20261226015424 +0000" channel="ES260001081">
+    <title>The Carpenter's Miracle</title>
+    <desc>En un pequeño pueblo llamado Benjamín ocurre un milagro: John Carey, el carpintero, consigue resucitar a un niño que había muerto ahogado. Tan solo con tocarlo, sin ningún tipo de explicación científica, John ha salvado una vida.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_DEQY451056A_511432101_0_20241114T033243107Z_53_imageprocessorclient-tvplus-linear-7cd5d896cc-thm6b.jpeg"/>
     <rating>
-      <value>15</value>
+      <value>12</value>
     </rating>
   </programme>
   <programme start="20261225190950 +0000" stop="20261225204502 +0000" channel="GB2600017PX">
@@ -475691,14 +475707,6 @@ También abrimos las puertas del Aula de Flamenco. Tenemos cerca de 60 clases y 
     <title>The Christmas Sitters</title>
     <desc>When holiday flight delays strand two parents, they double-book clashing babysitters: mom's uptight lawyer friend Nora and dad's laid-back musician brother Max. Sparks fly as chaos turns to chemistry—could a Christmas miracle be in the air?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_DEQY451056A_1217288830_0_20250926T034247700Z_28_imageprocessorclient-tvplus-linear-5db7c6bc99-24qh9.jpeg"/>
-    <rating>
-      <value>15</value>
-    </rating>
-  </programme>
-  <programme start="20261225173012 +0000" stop="20261225190950 +0000" channel="100% Christmas - Rakuten TV">
-    <title>Her Magical Christmas</title>
-    <desc>Marie Kendrick used to be the ‘Christmas Queen' until she had her heart broken by her first love at Christmas.To help, her family decide to give her a box of Christmas ornaments to lift her spirits. Like magic, great things start to happen… a promotion, a hot date!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_DEQY451056A_512081781_0_20241120T033329570Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-f6knd.jpeg"/>
     <rating>
       <value>15</value>
     </rating>
@@ -476777,14 +476785,6 @@ También abrimos las puertas del Aula de Flamenco. Tenemos cerca de 60 clases y 
     <category>Entertainment</category>
     <category>Series</category>
   </programme>
-  <programme start="20261225170119 +0000" stop="20261225184208 +0000" channel="USBB5200019FO">
-    <title>New for 2026: Christmas in Alaska</title>
-    <desc>Rival journalists get stuck together in snowy Alaska.</desc>
-    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3833318900_0_20261128T202653718Z_56_imageprocessorclient-tvplus-linear-6b56cc9f55-6lw45.jpeg"/>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20261225184208 +0000" stop="20261225202525 +0000" channel="USBB5200019FO">
     <title>A Christmas in Tennessee</title>
     <desc>Featuring Patricia Richardson, Caroline Rhea. Allison runs a bakery with her mother and daughter.</desc>
@@ -477585,11 +477585,6 @@ También abrimos las puertas del Aula de Flamenco. Tenemos cerca de 60 clases y 
     <category>Music</category>
     <category>Series</category>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="ES3600002W5">
-    <title>Navidad con Ñ</title>
-    <desc>¡Celebra la Navidad sintiéndote en casa con grandes éxitos navideños cantados en español!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2307212063_0_20261022T102305361Z_125_imageprocessorclient-tvplus-linear-b5879c6c6-pcrmw.png"/>
-  </programme>
   <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="ES3600002W5">
     <title>Navidad con Ñ</title>
     <desc>¡Celebra la Navidad sintiéndote en casa con grandes éxitos navideños cantados en español!</desc>
@@ -477616,6 +477611,11 @@ También abrimos las puertas del Aula de Flamenco. Tenemos cerca de 60 clases y 
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2307213093_0_20261022T102305361Z_94_imageprocessorclient-tvplus-linear-b5879c6c6-pcrmw.png"/>
   </programme>
   <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="ES3600002W5">
+    <title>Navidad en Vivo</title>
+    <desc>Disfruta con actuaciones en directo más festivas de sus artistas favoritos.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2307210471_0_20261022T102305361Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-pcrmw.png"/>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="ES3600002W5">
     <title>Navidad en Vivo</title>
     <desc>Disfruta con actuaciones en directo más festivas de sus artistas favoritos.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2307210471_0_20261022T102305361Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-pcrmw.png"/>
@@ -477820,11 +477820,6 @@ También abrimos las puertas del Aula de Flamenco. Tenemos cerca de 60 clases y 
 <episode-num system="xmltv_ns">
 </episode-num>
 </programme>
-  <programme start="20261225173732 +0000" stop="20261225184808 +0000" channel="Fireplace Vibes">
-    <title>Crackling Fireplace 4K</title>
-    <desc>Enjoy the crackling wood and warm flames of this 4K fireplace.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1126436986_0_20250813T211834497Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-brk6n.jpeg"/>
-  </programme>
   <programme start="20261225184808 +0000" stop="20261225195843 +0000" channel="Fireplace Vibes">
     <title>Wood Fireplace 4K</title>
     <desc>Feel the warmth of this natural wood burning fireplace during this winter season, in stunning 4K.</desc>
@@ -477848,6 +477843,11 @@ También abrimos las puertas del Aula de Flamenco. Tenemos cerca de 60 clases y 
   <programme start="20261225233030 +0000" stop="20261226004105 +0000" channel="Fireplace Vibes">
     <title>Fireplace Hearth 4K</title>
     <desc>Sit back, relax and enjoy the fire, in crystal clear 4K.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1126436986_0_20250813T211834497Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-brk6n.jpeg"/>
+  </programme>
+  <programme start="20261226004105 +0000" stop="20261226015141 +0000" channel="Fireplace Vibes">
+    <title>Crackling Fireplace 4K</title>
+    <desc>Enjoy the crackling wood and warm flames of this 4K fireplace.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1126436986_0_20250813T211834497Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-brk6n.jpeg"/>
   </programme>
   <programme start="20261225175515 +0000" stop="20261225195800 +0000" channel="5be1c0d81843b56328bc3fba">
@@ -477939,6 +477939,277 @@ También abrimos las puertas del Aula de Flamenco. Tenemos cerca de 60 clases y 
     <series-id system="pluto">6729007de1038900137f5401</series-id>
     <category>Movie</category>
     <category>Home &amp; Lifestyle</category>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="CNN en Español">
+    <title>Redacción</title>
+    <desc>Redaccion desde Buenos Aires presenta las principales historias de Estados Unidos y el mundo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2235844602_0_20260928T124413328Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
+  </programme>
+  <programme start="20261225173600 +0000" stop="20261225183900 +0000" channel="CLIPS dont lie">
+    <title>Especial Karol G</title>
+    <desc>Disfruta de los mejores hits de Karol G en una selección de videoclips con ritmo, flow y pura actitud.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2132577792_0_20260824T113214002Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-bx44l.jpeg"/>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Vevo Latino">
+    <title>Lo Más Pegao</title>
+    <desc>Los mayores éxitos de la música latina. Todo lo que suena en la radio, en las discotecas y ahora también en el salón de tu casa!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162732558_0_20260903T193609154Z_34_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png"/>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Vevo Retro">
+    <title>Generación Pop</title>
+    <desc>Los videoclips de artistas pop que marcaron a toda una generación.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2162733041_0_20260903T193608708Z_136_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.png"/>
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="Thats 80s">
+    <title>Ultimate 80s Classics!</title>
+    <desc>A playlist packed with 'remember when' moments! These are the biggest 80s hits we all know &amp; love!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255984226_0_20261005T095229195Z_69_imageprocessorclient-tvplus-linear-b5879c6c6-rgz62.png"/>
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261225180453 +0000" stop="20261225183029 +0000" channel="Ideas en 5 minutos Samsung TV">
+    <title>Regalos y tarjetas de última hora</title>
+    <desc>Regalos DIY fáciles, lindas tarjetas de último minuto y formas sencillas de envolver con estilo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2444884678_0_20261211T124927396Z_49_imageprocessorclient-tvplus-linear-8768d9877-2hxnx.jpeg"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261225183029 +0000" stop="20261225185445 +0000" channel="Ideas en 5 minutos Samsung TV">
+    <title>Postres Navideños Y Rápidos E Ideas</title>
+    <desc>¡Los mejores y más útiles trucos de Navidad!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2216956806_1_20260922T000740596Z_22_imageprocessorclient-tvplus-linear-b5879c6c6-2h2xg.jpeg"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261225185445 +0000" stop="20261225191929 +0000" channel="Ideas en 5 minutos Samsung TV">
+    <title>Usa Estas Ideas Navideñas</title>
+    <desc>La Navidad llegó! Trucos simples y hermosos para un gran espíritu festivo!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2216953830_3_20260922T000740404Z_73_imageprocessorclient-tvplus-linear-b5879c6c6-dxx2l.jpeg"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261225173500 +0000" stop="20261225183600 +0000" channel="Love the planet">
+    <title>Defensas Salvajes</title>
+    <desc>Todas estas criaturas utilizan veneno y ponzoña para atacar, defenderse y cazar, con resultados devastadores.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2415581657_2_20261130T114709967Z_1_imageprocessorclient-tvplus-linear-8768d9877-6tvzd.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="Weather Spy">
+    <title>Sinister Storms | Forces of Nature</title>
+    <desc>Floods, flurries, funnels, and fires all prove to be mighty forces of nature.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_546196760_0_20240817T124339978Z_54_imageprocessorclient-tvplus-linear-64ff86dd75-xglr7.jpeg"/>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="Weather Spy">
+    <title>Sinister Storms | Sky's Wrath</title>
+    <desc>From storm clouds to northern lights, high winds to meteor showers, chaos reigns in the skies.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_546196760_0_20240817T124339978Z_54_imageprocessorclient-tvplus-linear-64ff86dd75-xglr7.jpeg"/>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261225181657 +0000" stop="20261225191638 +0000" channel="LOL España">
+    <title>Vaya Semanita</title>
+    <sub-title>Episodio 8</sub-title>
+    <desc>Programa de humor que incluye sketches relacionados con temas de actualidad con la intención de reírse de lo cotidiano y reflejar con humor todo lo que ocurre a nuestro alrededor.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_GBPBB1501FZ_2460460394_0_20261217T082404538Z_18_imageprocessorclient-tvplus-linear-7955546f8d-bpb97.jpeg"/>
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261225180017 +0000" stop="20261225183017 +0000" channel="The Pet Collective">
+    <title>The Pet Collective</title>
+    <sub-title>Spotlight: Christmas Edition</sub-title>
+    <desc>A spotlight on fun festive paws, holiday cheer and Christmas cuteness!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_2404231712_0_20261125T225923967Z_88_imageprocessorclient-tvplus-linear-b5879c6c6-v2dgk.png"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261225183017 +0000" stop="20261225190017 +0000" channel="The Pet Collective">
+    <title>The Pet Collective</title>
+    <sub-title>S1 E01</sub-title>
+    <desc>This is the Christmas gift you've been waiting for.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_486535590_0_20231128T163750505Z_29.jpeg"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261225175452 +0000" stop="20261225182706 +0000" channel="Just For Laughs">
+    <title>Just for Laughs Gags</title>
+    <sub-title>S8 E11</sub-title>
+    <desc>Young superheroes leap into action, a taxi loses half its car, and a gelato machine refuses to stop serving dessert.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_2191116341_0_20260913T223240871Z_91_imageprocessorclient-tvplus-linear-b5879c6c6-2h2xg.png"/>
+    <rating>
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20261225182706 +0000" stop="20261225185721 +0000" channel="Just For Laughs">
+    <title>Just for Laughs Gags</title>
+    <sub-title>S9 E15</sub-title>
+    <desc>Get ready for some laughs! This episode of GAGS brings you pranks involving a talented child artist, a police dog, an accomplice in a bubble bath, and many other hilarious pranks!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_1394790496_0_20251130T221605287Z_46_imageprocessorclient-tvplus-linear-85d7d49859-drfrv.png"/>
+    <rating>
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20261225180002 +0000" stop="20261225183002 +0000" channel="People Are Awesome">
+    <title>Exhibition Awesome</title>
+    <sub-title>S3 E13</sub-title>
+    <desc>These inspirational movers and groovers are going with the flow.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_487426990_0_20240103T164004217Z_160.jpeg"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261225183002 +0000" stop="20261225190003 +0000" channel="People Are Awesome">
+    <title>Exhibition Awesome</title>
+    <sub-title>S4 E01</sub-title>
+    <desc>Athletes of all kinds reach for new heights.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_485726237_0_20231102T163023783Z_38.jpeg"/>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261225175700 +0000" stop="20261225182700 +0000" channel="Trailers">
+    <title>Close Up</title>
+    <desc>La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1263303072_0_20251017T141136989Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-9tsm4.jpeg"/>
+  </programme>
+  <programme start="20261225182700 +0000" stop="20261225185700 +0000" channel="Trailers">
+    <title>Close Up</title>
+    <desc>La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1263303072_0_20251017T141136989Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-9tsm4.jpeg"/>
+  </programme>
+  <programme start="20261225165056 +0000" stop="20261225182605 +0000" channel="Planeta de Cine">
+    <title>Atrapados</title>
+    <desc>Mary es una psicóloga infantil que vive en una aislada casa del bosque con su hijastro Stephen, un adolescente en estado vegetativo desde el accidente de coche en el que murió su padre. Mary ha decidido trasladarle a un centro especializado en el cuidado de pacientes como él, pero antes debe prepararse para pasar una gran tormenta que se acerca.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1829918731_33_20260506T114732642Z_127_imageprocessorclient-tvplus-linear-74d4c47476-bbmsk.jpeg"/>
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261225172058 +0000" stop="20261225190129 +0000" channel="Grjngo">
+    <title>La senda de la traición</title>
+    <desc>Tras la Guerra Civil, el forajido Rollins y su banda provocan tensiones entre colonos e indígenas. Winnetou y Old Shatterhand intentan mantener la paz, pero Winnetou es acusado de asesinar al hijo del jefe Búfalo Blanco, con pruebas falsas. Old Shatterhand debe descubrir la verdad y salvar a su amigo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352137A_2030913311_0_20260719T221306029Z_1_imageprocessorclient-tvplus-linear-66fc4d58c8-78fkg.jpeg"/>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261225175439 +0000" stop="20261225182141 +0000" channel="La Abeja Maya">
+    <title>La abeja Maya</title>
+    <desc>La historia se centra en las aventuras de Maya, una joven abeja inquieta, aventurera y preguntona, así como de la forma que tiene de desenvolverse en un entorno plagado de todo tipo de insectos y demás bichitos. Maya es enviada por la abeja reina a buscar polen para su colmena. En esa tarea Maya, junto a su inseparable amigo Willi el zángano, descubre un mundo nuevo a su alrededor y entabla amistad con numerosas criaturas del bosque como el saltamontes Flip, la araña Tecla, la mosca Puck, el escarabajo Kurt o el ratón Alejandro. Es obvio, además, que no sólo se trata de una magnífica serie para los niños, sino que también tiene unos valores extraordinarios de libertad, fraternidad, paz y amistad que pueden y deben ser atendidos por muchos adultos.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1829922721_24_20260506T114740499Z_91_imageprocessorclient-tvplus-linear-74d4c47476-9tgkn.jpeg"/>
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261225182141 +0000" stop="20261225191913 +0000" channel="La Abeja Maya">
+    <title>Maya 3D E89-92</title>
+    <desc>El tesoro para las hormigas | Una madre muy peculiar | Una sombra de duda | El comilón de miel</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1830034998_24_20260506T114741497Z_39_imageprocessorclient-tvplus-linear-74d4c47476-9tgkn.jpeg"/>
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261225180529 +0000" stop="20261225183329 +0000" channel="ESAJ3800007PC">
+    <title>La pera limonera</title>
+    <desc>Programa de cocina presentado por Daniel Yranzo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352135A_2470310323_0_20261221T024709965Z_1_imageprocessorclient-tvplus-linear-7955546f8d-8j85w.jpeg"/>
+  </programme>
+  <programme start="20261225183329 +0000" stop="20261225190529 +0000" channel="ESAJ3800007PC">
+    <title>La pera limonera</title>
+    <desc>Programa de cocina presentado por Daniel Yranzo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQU352135A_2470299504_0_20261221T024709965Z_39_imageprocessorclient-tvplus-linear-7955546f8d-8j85w.jpeg"/>
+  </programme>
+  <programme start="20261225174500 +0000" stop="20261225190000 +0000" channel="Águila Roja (Samsung TV)">
+    <title>Águila Roja</title>
+    <desc>La Marquesa y el Comisario están desesperados. Nuño ha sido acusado de violar a la joven Beatriz</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1227483513_0_20250930T203220176Z_50_imageprocessorclient-tvplus-linear-5db7c6bc99-4h9xv.jpeg"/>
+  </programme>
+  <programme start="20261225165442 +0000" stop="20261225184622 +0000" channel="RTVE Somos Cine (Samsung TV)">
+    <title>Todas las lunas</title>
+    <desc>Durante los estertores de la última guerra carlista, una niña es rescatada de un orfanato por una misteriosa mujer que habita en el bosque profundo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2478974653_1_20261224T081353262Z_25_imageprocessorclient-tvplus-linear-7955546f8d-67jpn.jpeg"/>
+  </programme>
+  <programme start="20261225175654 +0000" stop="20261225182731 +0000" channel="RTVE Cuéntame cómo pasó (Samsung TV)">
+    <title>Cuéntame cómo pasó</title>
+    <sub-title>S08 E21</sub-title>
+    <desc>El último capítulo de la temporada de Cuéntame cómo pasó tendrá sorpresas para todos y no dejará indiferente a nadie. Entre los problemas políticos y sociales que vivía la España de 1975, cargada de huelgas, paros y detenciones, los Alcántara intentan salir adelante, cada uno a su manera, pero de la mejor forma posible...</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2459625307_0_20261217T034857229Z_55_imageprocessorclient-tvplus-linear-7955546f8d-pmcln.jpeg"/>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20261225182731 +0000" stop="20261225185800 +0000" channel="RTVE Cuéntame cómo pasó (Samsung TV)">
+    <title>Cuéntame cómo pasó</title>
+    <sub-title>S08 E21</sub-title>
+    <desc>El último capítulo de la temporada de Cuéntame cómo pasó tendrá sorpresas para todos y no dejará indiferente a nadie. Entre los problemas políticos y sociales que vivía la España de 1975, cargada de huelgas, paros y detenciones, los Alcántara intentan salir adelante, cada uno a su manera, pero de la mejor forma posible...</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2459625307_0_20261217T034857229Z_55_imageprocessorclient-tvplus-linear-7955546f8d-pmcln.jpeg"/>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20261225171416 +0000" stop="20261225182201 +0000" channel="RTVE La Moderna (Samsung TV)">
+    <title>Episodio 87</title>
+    <desc>Doña Carla continua con su estrategia de conseguir sacarle información a Aguirre acerca de lo que sabe sobre Jacobo. Teresa malmete contra Matilde.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_2465280892_0_20261219T073130184Z_15_imageprocessorclient-tvplus-linear-7955546f8d-xh8fd.jpeg"/>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225190000 +0000" channel="RTVE Cocina (Samsung TV)">
+    <title>To Be Announced</title>
+    <desc>Program information is not yet available</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_784724729_1_20250408T173952816Z_142_imageprocessorclient-tvplus-linear-6fb5b47f79-84mv4.jpeg"/>
+  </programme>
+  <programme start="20261225173857 +0000" stop="20261225191350 +0000" channel="ES260001081">
+    <title>Paraíso navideño (2018)</title>
+    <desc>La Navidad no es un buena época para Heidi Neill, una artista con problemas.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_DEQY451056A_1287723336_0_20251029T034039286Z_65_imageprocessorclient-tvplus-linear-5db7c6bc99-trv6z.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225173012 +0000" stop="20261225190950 +0000" channel="GB2600017PX">
+    <title>Her Magical Christmas</title>
+    <desc>Marie Kendrick used to be the ‘Christmas Queen' until she had her heart broken by her first love at Christmas.To help, her family decide to give her a box of Christmas ornaments to lift her spirits. Like magic, great things start to happen… a promotion, a hot date!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_DEQY451056A_512081781_0_20241120T033329570Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-f6knd.jpeg"/>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20261225173012 +0000" stop="20261225190950 +0000" channel="100% Christmas - Rakuten TV">
+    <title>Her Magical Christmas</title>
+    <desc>Marie Kendrick used to be the ‘Christmas Queen' until she had her heart broken by her first love at Christmas.To help, her family decide to give her a box of Christmas ornaments to lift her spirits. Like magic, great things start to happen… a promotion, a hot date!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_DEQY451056A_512081781_0_20241120T033329570Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-f6knd.jpeg"/>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme>
+  <programme start="20261225170119 +0000" stop="20261225184208 +0000" channel="USBB5200019FO">
+    <title>New for 2026: Christmas in Alaska</title>
+    <desc>Rival journalists get stuck together in snowy Alaska.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3833318900_0_20261128T202653718Z_56_imageprocessorclient-tvplus-linear-6b56cc9f55-6lw45.jpeg"/>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="ES3600002W5">
+    <title>Navidad con Ñ</title>
+    <desc>¡Celebra la Navidad sintiéndote en casa con grandes éxitos navideños cantados en español!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2307212063_0_20261022T102305361Z_125_imageprocessorclient-tvplus-linear-b5879c6c6-pcrmw.png"/>
+  </programme>
+  <programme start="20261225173732 +0000" stop="20261225184808 +0000" channel="Fireplace Vibes">
+    <title>Crackling Fireplace 4K</title>
+    <desc>Enjoy the crackling wood and warm flames of this 4K fireplace.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1126436986_0_20250813T211834497Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-brk6n.jpeg"/>
   </programme>
 	<programme start="20261225123500 +0100" stop="20261225145500 +0100" channel="La 1 HD">
     <title>Viaje al centro de la tele T15 · 70 superestrellas</title>
