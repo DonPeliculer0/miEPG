@@ -49,7 +49,7 @@ Sky.Sport.Legend.it,Sky Sport Legend,https://guidatv.sky.it/logo/578skysportlege
 Sky.Sport..251.it,Sky Sport  251,https://guidatv.sky.it/logo/917skysport_Light_Fit.png?checksum=4f061bab-25db-4c9b-8220-e560abc222b5?tr=n-logo_80
 Sky.Sport..252.it,Sky Sport  252,https://guidatv.sky.it/logo/951skysport_Light_Fit.png?tr=n-logo_80
 Sky.Sport..253.it,Sky Sport  253,https://guidatv.sky.it/logo/233233_Light_Fit.png?checksum=cde08272-c3a9-40f5-942d-0c32d01095d1?tr=n-logo_80
-Sky.Sport..254.it,Sky Sport  254,
+Sky.Sport..254.it,Sky Sport  254,https://guidatv.sky.it/logo/234skysport_Light_Fit.png?tr=n-logo_80
 Sky.Sport..255.it,Sky Sport  255,
 Sky.Sport..256.it,Sky Sport  256,
 Sky.Sport..257.it,Sky Sport  257,
@@ -182,8 +182,8 @@ Real.Time.it,Real Time,
 HGTV.it,HGTV,
 Food.Network.it,Food Network,
 Motor.Trend.it,Motor Trend,
-Discovery.Channel.it,Discovery Channel,https://www.tivu.tv/_common/images/loghi_epg/logo_15212.png
-Solocalcio.it.it,Solocalcio,https://www.tivu.tv/_common/images/loghi_epg/logo_4996.png
+Discovery.Channel.it,Discovery Channel,
+Solocalcio.it.it,Solocalcio,
 DAZN.1.it.it,DAZN 1,https://guidatv.sky.it/logo/566dazn1_Light_Fit.png?checksum=c755def2-ca8b-4941-a87c-345487727272?tr=n-logo_80
 DAZN.2.it.it,DAZN 2,https://guidatv.sky.it/logo/535dazn2_Light_Fit.png?checksum=af9c8e0f-77ec-4da7-913c-af23e2519823?tr=n-logo_80
 Eurosport.Italia.it,Eurosport Italia,https://staticqbr-ch-prod.prod.cdn.dmdsdp.com/image-service/intent/SV09320/channelLogo?type=channel

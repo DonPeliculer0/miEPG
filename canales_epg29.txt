@@ -902,12 +902,12 @@ ar:.كدك.إف.إم.ae,ar: كدك إف إم,https://starzplay-img-prod-ssl.akam
 ar:.أبوظبي.كلاسيك.إف.إم.ae,ar: أبوظبي كلاسيك إف إم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadclassicfm/active/46e65cc866962d1e72046d9202897c57.png
 ar:.راديو.1.ae,ar: راديو 1,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnradio1fm/active/c7bd6188415bd5192c0010b055b95d22.png
 ar:.إذاعة.أبوظبي.إف.إم.ae,ar: إذاعة أبوظبي إف إم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/abudhabifm/active/4c5b88c3228df5b7bacf91f69993e0bc.png
-Dubai.ae,Dubai,https://dmi-vod-prod.akamaized.net/images/channels_transparent/DTV_1280x720.png
-Sama.Dubai.ae,Sama Dubai,https://dmi-vod-prod.akamaized.net/images/channels_transparent/SamaTV_1280x720.png
-Dubai.Sports.2.ae,Dubai Sports 2,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Dsports_2_1280x720.png
-Dubai.Racing.2.ae,Dubai Racing 2,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Racing_2_1280x720.png
-Noor.DubaiTV.ae,Noor DubaiTV,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Noor_Dubai_TV_1280x720.png
-One.Tv.ae,One Tv,https://dmi-vod-prod.akamaized.net/images/channels_transparent/OneTV_1280x720.png
-Dubai.Sports.1.ae,Dubai Sports 1,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Dsports_1_1280x720.png
-Dubai.Racing.1.ae,Dubai Racing 1,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Racing_1_1280x720.png
-Dubai.Zaman.ae,Dubai Zaman,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Zaman_1280x720.png
+Dubai.ae,Dubai,
+Sama.Dubai.ae,Sama Dubai,
+Dubai.Sports.2.ae,Dubai Sports 2,
+Dubai.Racing.2.ae,Dubai Racing 2,
+Noor.DubaiTV.ae,Noor DubaiTV,
+One.Tv.ae,One Tv,
+Dubai.Sports.1.ae,Dubai Sports 1,
+Dubai.Racing.1.ae,Dubai Racing 1,
+Dubai.Zaman.ae,Dubai Zaman,
