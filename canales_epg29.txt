@@ -143,7 +143,7 @@ Karbala.TV.HD.ae,Karbala TV HD,https://www.sat.tv/wp-content/themes/twentytwenty
 Al.Forat.ae,Al Forat,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-226055.png
 Iraq.Now.ae,Iraq Now,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-37306.png
 Alawla.ae,Alawla,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-519.png
-Al.Iraqiya.Kurd.ae,Al Iraqiya Kurd,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-152965.png
+Al.Iraqiya.Kurd.ae,Al Iraqiya Kurd,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-152965.png
 Kurdistan.TV.ae,Kurdistan TV,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-480.png
 KurdMax.HD.ae,KurdMax HD,https://www.sat.tv/wp-content/uploads/2022/09/logo.png
 Kurdsat.ae,Kurdsat,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-37998.png
@@ -308,7 +308,7 @@ Algérie.3.HD.ae,Algérie 3 HD,https://www.sat.tv/wp-content/themes/twentytwenty
 Echorouk.News.ae,Echorouk News,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-321.png
 Ennahar.TV.ae,Ennahar TV,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-39401.png
 Bilad.ae,Bilad,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-132.png
-El.Hayat.TV.ae,El Hayat TV,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-46069.png
+El.Hayat.TV.ae,El Hayat TV,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-46069.png
 Al.24.News.ae,Al 24 News,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-36907.png
 Nile.News.ae,Nile News,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-169.png
 Halab.Today.TV.ae,Halab Today TV,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-225669.png
@@ -341,7 +341,7 @@ Al.Jamahiriya.TV.ae,Al Jamahiriya TV,https://www.sat.tv/wp-content/themes/twenty
 Libya.Alhadath.HD.ae,Libya Alhadath HD,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-31260.png
 Libya.Alrasmia.Channel.ae,Libya Alrasmia Channel,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-257.png
 Libya.Al.Hedaya.ae,Libya Al Hedaya,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-1405665.png
-LuaLua.TV.HD.ae,LuaLua TV HD,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-226497.png
+LuaLua.TV.HD.ae,LuaLua TV HD,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-226497.png
 Mekameleen.ae,Mekameleen,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-425.png
 Misr.Al.Zeraeey.ae,Misr Al Zeraeey,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-226489.png
 Palestine.HD.ae,Palestine HD,https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-6196.png
@@ -735,7 +735,7 @@ en:.MTV.India.ae,en: MTV India,https://starzplay-img-prod-ssl.akamaized.net/prd-
 en:.Bloom.ae,en: Bloom,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/bloomtv/active/9bcbdc333430a207ce4d49d79a59acff.png
 en:.Looney.Tunes.By.CN.ae,en: Looney Tunes By CN,
 en:.Al.Sanafer.ae,en: Al Sanafer,
-en:.Kartoon.Channel!.-.Live.ae,en: Kartoon Channel! - Live,
+en:.Kartoon.Channel!.-.Live.ae,en: Kartoon Channel! - Live,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png
 en:.Gulli.ae,en: Gulli,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/gulli/active/a1ae2fe60ce0e9a9d9f4bd799c8474db.png
 en:.TiJi.ae,en: TiJi,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/tijitv/active/a6da11a0a2922caa6cf6c70a57f384bb.png
 en:.Zee.Bangla.ae,en: Zee Bangla,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/zeebangla/active/02ee03e55f48f2e6efcc9448bcf4fc28.png
@@ -856,7 +856,7 @@ ar:.إم.تي.في.إنديا.ae,ar: إم تي في إنديا,https://starzplay
 ar:.بلوم.ae,ar: بلوم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/bloomtv/active/9bcbdc333430a207ce4d49d79a59acff.png
 ar:.لوني.تونز.باي.سي.إن.ae,ar: لوني تونز باي سي إن,
 ar:.أل.سنافر.ae,ar: أل سنافر,
-ar:.كارتون.شانل.ae,ar: كارتون شانل,
+ar:.كارتون.شانل.ae,ar: كارتون شانل,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png
 ar:.غولي.ae,ar: غولي,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/gulli/active/a1ae2fe60ce0e9a9d9f4bd799c8474db.png
 ar:.تي.جي.ae,ar: تي جي,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/tijitv/active/a6da11a0a2922caa6cf6c70a57f384bb.png
 ar:.زي.بنغلا.ae,ar: زي بنغلا,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/zeebangla/active/02ee03e55f48f2e6efcc9448bcf4fc28.png
@@ -902,12 +902,12 @@ ar:.كدك.إف.إم.ae,ar: كدك إف إم,https://starzplay-img-prod-ssl.akam
 ar:.أبوظبي.كلاسيك.إف.إم.ae,ar: أبوظبي كلاسيك إف إم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadclassicfm/active/46e65cc866962d1e72046d9202897c57.png
 ar:.راديو.1.ae,ar: راديو 1,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnradio1fm/active/c7bd6188415bd5192c0010b055b95d22.png
 ar:.إذاعة.أبوظبي.إف.إم.ae,ar: إذاعة أبوظبي إف إم,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/abudhabifm/active/4c5b88c3228df5b7bacf91f69993e0bc.png
-Dubai.ae,Dubai,
-Sama.Dubai.ae,Sama Dubai,
-Dubai.Sports.2.ae,Dubai Sports 2,
-Dubai.Racing.2.ae,Dubai Racing 2,
-Noor.DubaiTV.ae,Noor DubaiTV,
-One.Tv.ae,One Tv,
-Dubai.Sports.1.ae,Dubai Sports 1,
-Dubai.Racing.1.ae,Dubai Racing 1,
-Dubai.Zaman.ae,Dubai Zaman,
+Dubai.ae,Dubai,https://dmi-vod-prod.akamaized.net/images/channels_transparent/DTV_1280x720.png
+Sama.Dubai.ae,Sama Dubai,https://dmi-vod-prod.akamaized.net/images/channels_transparent/SamaTV_1280x720.png
+Dubai.Sports.2.ae,Dubai Sports 2,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Dsports_2_1280x720.png
+Dubai.Racing.2.ae,Dubai Racing 2,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Racing_2_1280x720.png
+Noor.DubaiTV.ae,Noor DubaiTV,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Noor_Dubai_TV_1280x720.png
+One.Tv.ae,One Tv,https://dmi-vod-prod.akamaized.net/images/channels_transparent/OneTV_1280x720.png
+Dubai.Sports.1.ae,Dubai Sports 1,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Dsports_1_1280x720.png
+Dubai.Racing.1.ae,Dubai Racing 1,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Racing_1_1280x720.png
+Dubai.Zaman.ae,Dubai Zaman,https://dmi-vod-prod.akamaized.net/images/channels_transparent/Zaman_1280x720.png
