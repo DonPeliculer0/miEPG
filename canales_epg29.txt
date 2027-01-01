@@ -677,7 +677,7 @@ en:.Majid.TV.ae,en: Majid TV,https://starzplay-img-prod-ssl.akamaized.net/prd-pe
 en:.Spacetoon.ae,en: Spacetoon,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/spacetoon/active/49f3866d8762fa3a0ee59cf27d218550.png
 en:.Cartoon.Network.Arabic.ae,en: Cartoon Network Arabic,
 en:.Asianet.ME.ae,en: Asianet ME,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/asianethd/active/ffd7f8f6bb94c02f62df1ac9cbd40d81.png
-en:.Asianet.Cinema.ae,en: Asianet Cinema,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/asianetcinema-active.png
+en:.Asianet.Cinema.ae,en: Asianet Cinema,
 en:.Colors.HD.ae,en: Colors HD,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/colorshd/active/3e8fd0ab64f1ae2e85200b9253d9868a.png
 en:.Colors.Kannada.ae,en: Colors Kannada,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/colorskannada/active/8d17c173f4b177554c4550436de3142e.png
 en:.Sky.News.ae,en: Sky News,
@@ -686,7 +686,7 @@ en:.India.Today.TV.ae,en: India Today TV,https://starzplay-img-prod-ssl.akamaize
 en:.Republic.TV.ae,en: Republic TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/republictv/active/460c1490653cec76b7f7426ce5ff2640.png
 en:.Asianet.News.ae,en: Asianet News,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/anews-active.png
 en:.Manorama.News.ae,en: Manorama News,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/manoramanews/active/cbd04ba3010ca27d297f93d60395c575.png
-en:.Reporter.TV.ae,en: Reporter TV,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/reportertv/active/1cf2c8b05a8a30f16d492d91a9772796.png
+en:.Reporter.TV.ae,en: Reporter TV,
 en:.Asharq.Bloomberg.ae,en: Asharq Bloomberg,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/alsharqnews-active.png
 en:.CNBC.Arabiya.HD.ae,en: CNBC Arabiya HD,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/cnbc-active.png
 en:.CGTN.ae,en: CGTN,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/cgtn-active.png
@@ -798,7 +798,7 @@ ar:.قناة.ماجد.ae,ar: قناة ماجد,https://starzplay-img-prod-ssl.ak
 ar:.سبيستون.ae,ar: سبيستون,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/spacetoon/active/49f3866d8762fa3a0ee59cf27d218550.png
 ar:.كرتون.نتورك.بالعربية.ae,ar: كرتون نتورك بالعربية,
 ar:.آسيا.نت.مي.ae,ar: آسيا نت مي,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/asianethd/active/ffd7f8f6bb94c02f62df1ac9cbd40d81.png
-ar:.آسيانت.سينما.ae,ar: آسيانت سينما,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/asianetcinema-active.png
+ar:.آسيانت.سينما.ae,ar: آسيانت سينما,
 ar:.كلرز.إتش.دي.ae,ar: كلرز إتش دي,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/colorshd/active/3e8fd0ab64f1ae2e85200b9253d9868a.png
 ar:.كولورز.كانادا.ae,ar: كولورز كانادا,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/colorskannada/active/8d17c173f4b177554c4550436de3142e.png
 ar:.سكاي.نيوز.ae,ar: سكاي نيوز,
@@ -807,7 +807,7 @@ ar:.قناة.إنديا.توداي.التلفزيونية.ae,ar: قناة إند
 ar:.ريبابليك.تي.في.ae,ar: ريبابليك تي في,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/republictv/active/460c1490653cec76b7f7426ce5ff2640.png
 ar:.آسيانيت.نيوز.ae,ar: آسيانيت نيوز,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/anews-active.png
 ar:.مانوراما.نيوز.ae,ar: مانوراما نيوز,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/manoramanews/active/cbd04ba3010ca27d297f93d60395c575.png
-ar:.ريبورتر.تي.في.ae,ar: ريبورتر تي في,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/reportertv/active/1cf2c8b05a8a30f16d492d91a9772796.png
+ar:.ريبورتر.تي.في.ae,ar: ريبورتر تي في,
 ar:.الشرق.بلومبرغ.ae,ar: الشرق بلومبرغ,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/alsharqnews-active.png
 ar:.سي.إن.بي.سي.عربية.-.مباشر.ae,ar: سي إن بي سي عربية - مباشر,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/cnbc-active.png
 ar:.سي.جي.تي.إن.ae,ar: سي جي تي إن,https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/cgtn-active.png
